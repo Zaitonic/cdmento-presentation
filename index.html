@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,7 +8,9 @@
   <link rel="icon" type="image/svg+xml" href="assets/cdmento-favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;600;700&family=Manrope:wght@600;700;800&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <style>
     :root {
@@ -52,9 +55,14 @@
       --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-    html, body {
+    html,
+    body {
       width: 100%;
       height: 100%;
       overflow: hidden;
@@ -91,7 +99,10 @@
       mask-image: radial-gradient(ellipse at center, black 45%, transparent 92%);
     }
 
-    body.dark-slide .ambient-bg { opacity: 0; }
+    body.dark-slide .ambient-bg {
+      opacity: 0;
+    }
+
     body.dark-slide .ambient-grid {
       background-image:
         linear-gradient(to right, rgba(167, 139, 250, 0.06) 1px, transparent 1px),
@@ -190,9 +201,17 @@
     }
 
     @keyframes orbFloat {
-      0% { transform: translate(0, 0) scale(1); }
-      50% { transform: translate(18px, -22px) scale(1.06); }
-      100% { transform: translate(-12px, 14px) scale(0.96); }
+      0% {
+        transform: translate(0, 0) scale(1);
+      }
+
+      50% {
+        transform: translate(18px, -22px) scale(1.06);
+      }
+
+      100% {
+        transform: translate(-12px, 14px) scale(0.96);
+      }
     }
 
     /* Typography */
@@ -247,8 +266,15 @@
     }
 
     @keyframes gradientShift {
-      0%, 100% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
+
+      0%,
+      100% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
     }
 
     .subtitle {
@@ -258,8 +284,13 @@
       max-width: 780px;
     }
 
-    .aurora-dark .subtitle { color: #CBD5E1; }
-    .mono { font-family: var(--font-mono); }
+    .aurora-dark .subtitle {
+      color: #CBD5E1;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+    }
 
     code {
       font-family: var(--font-mono);
@@ -296,7 +327,9 @@
     .accent-top::before {
       content: '';
       position: absolute;
-      top: 0; left: 0; right: 0;
+      top: 0;
+      left: 0;
+      right: 0;
       height: 4px;
       background: var(--accent, var(--primary));
     }
@@ -314,7 +347,9 @@
       transition: transform 0.24s var(--ease-out);
     }
 
-    .card:hover .icon-box { transform: scale(1.08) rotate(-3deg); }
+    .card:hover .icon-box {
+      transform: scale(1.08) rotate(-3deg);
+    }
 
     /* Pills & Badges */
     .pill {
@@ -359,16 +394,26 @@
     .btn-glow::after {
       content: '';
       position: absolute;
-      top: 0; left: -60%;
-      width: 40%; height: 100%;
+      top: 0;
+      left: -60%;
+      width: 40%;
+      height: 100%;
       background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.26), transparent);
       transform: skewX(-20deg);
       animation: btnShimmer 4.2s ease-in-out infinite;
     }
 
     @keyframes btnShimmer {
-      0%, 55% { left: -60%; }
-      85%, 100% { left: 130%; }
+
+      0%,
+      55% {
+        left: -60%;
+      }
+
+      85%,
+      100% {
+        left: 130%;
+      }
     }
 
     .btn-glow:hover {
@@ -399,11 +444,37 @@
     }
 
     /* Grids & Lists */
-    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-    .split-left { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 18px; align-items: stretch; }
-    .split-right { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 18px; align-items: center; }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .split-left {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .split-right {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 18px;
+      align-items: center;
+    }
 
     .clean-list {
       list-style: none;
@@ -458,7 +529,8 @@
       color: var(--ink-primary);
     }
 
-    .tbl td.num, .tbl th.num {
+    .tbl td.num,
+    .tbl th.num {
       text-align: right;
       font-family: var(--font-mono);
     }
@@ -486,7 +558,12 @@
       transition: all 0.2s var(--ease-out);
     }
 
-    .studio-tab:hover { transform: translateY(-2px); border-color: #B9AFF0; color: var(--primary); }
+    .studio-tab:hover {
+      transform: translateY(-2px);
+      border-color: #B9AFF0;
+      color: var(--primary);
+    }
+
     .studio-tab.active {
       color: #FFFFFF;
       background: var(--tab-color, var(--primary));
@@ -494,12 +571,26 @@
       box-shadow: 0 6px 16px rgba(117, 96, 220, 0.22);
     }
 
-    .tab-panel { display: none; width: 100%; }
-    .tab-panel.active { display: block; animation: fadeInPanel 0.3s var(--ease-out); }
+    .tab-panel {
+      display: none;
+      width: 100%;
+    }
+
+    .tab-panel.active {
+      display: block;
+      animation: fadeInPanel 0.3s var(--ease-out);
+    }
 
     @keyframes fadeInPanel {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     /* Clickable Screenshot Thumbnail */
@@ -550,7 +641,9 @@
 
     .step-progress-line {
       position: absolute;
-      top: 26px; left: 12%; right: 12%;
+      top: 26px;
+      left: 12%;
+      right: 12%;
       height: 4px;
       background: #E2E8F0;
       border-radius: 4px;
@@ -578,7 +671,11 @@
       font-family: var(--font-body);
     }
 
-    .step-btn:hover { transform: translateY(-2px); border-color: #B9AFF0; }
+    .step-btn:hover {
+      transform: translateY(-2px);
+      border-color: #B9AFF0;
+    }
+
     .step-btn.active {
       border-color: var(--step-color, var(--primary));
       box-shadow: 0 10px 24px rgba(117, 96, 220, 0.15);
@@ -586,7 +683,8 @@
     }
 
     .step-num {
-      width: 36px; height: 36px;
+      width: 36px;
+      height: 36px;
       border-radius: 10px;
       margin: 0 auto 8px auto;
       display: flex;
@@ -617,7 +715,9 @@
       transition: transform 0.62s var(--ease-out);
     }
 
-    .flip-card.flipped { transform: rotateY(180deg); }
+    .flip-card.flipped {
+      transform: rotateY(180deg);
+    }
 
     .flip-face {
       position: absolute;
@@ -633,8 +733,16 @@
       box-shadow: var(--shadow-md);
     }
 
-    .flip-front { background: linear-gradient(135deg, #7560DC 0%, #5E48C8 100%); color: #FFFFFF; }
-    .flip-back { background: linear-gradient(135deg, #141620 0%, #10B981 140%); color: #FFFFFF; transform: rotateY(180deg); }
+    .flip-front {
+      background: linear-gradient(135deg, #7560DC 0%, #5E48C8 100%);
+      color: #FFFFFF;
+    }
+
+    .flip-back {
+      background: linear-gradient(135deg, #141620 0%, #10B981 140%);
+      color: #FFFFFF;
+      transform: rotateY(180deg);
+    }
 
     /* Interactive Quiz Option */
     .quiz-opt {
@@ -652,23 +760,62 @@
       font-family: var(--font-body);
     }
 
-    .quiz-opt:hover { border-color: var(--primary); background: var(--primary-soft); }
-    .quiz-opt.correct { border-color: var(--emerald); background: var(--emerald-soft); color: #065F46; font-weight: 700; }
-    .quiz-opt.wrong { border-color: var(--rose); background: var(--rose-soft); color: #9F1239; }
+    .quiz-opt:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .quiz-opt.correct {
+      border-color: var(--emerald);
+      background: var(--emerald-soft);
+      color: #065F46;
+      font-weight: 700;
+    }
+
+    .quiz-opt.wrong {
+      border-color: var(--rose);
+      background: var(--rose-soft);
+      color: #9F1239;
+    }
 
     /* Animated SVG Dashed Flow & Pulse */
-    .dash-flow { stroke-dasharray: 8 6; animation: dashFlow 14s linear infinite; }
-    @keyframes dashFlow { to { stroke-dashoffset: -280; } }
-    .live-pulse { transform-origin: center; transform-box: fill-box; animation: pulseDot 2s ease-in-out infinite; }
+    .dash-flow {
+      stroke-dasharray: 8 6;
+      animation: dashFlow 14s linear infinite;
+    }
+
+    @keyframes dashFlow {
+      to {
+        stroke-dashoffset: -280;
+      }
+    }
+
+    .live-pulse {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: pulseDot 2s ease-in-out infinite;
+    }
+
     @keyframes pulseDot {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.48); opacity: 0.45; }
+
+      0%,
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+
+      50% {
+        transform: scale(1.48);
+        opacity: 0.45;
+      }
     }
 
     /* Bottom Progress Bar & Chrome */
     .progress-track {
       position: fixed;
-      bottom: 0; left: 0; width: 100%;
+      bottom: 0;
+      left: 0;
+      width: 100%;
       height: 4px;
       background: rgba(148, 163, 184, 0.22);
       z-index: 60;
@@ -683,7 +830,9 @@
 
     .bottom-chrome {
       position: fixed;
-      bottom: 14px; left: 26px; right: 26px;
+      bottom: 14px;
+      left: 26px;
+      right: 26px;
       z-index: 55;
       display: flex;
       align-items: center;
@@ -710,7 +859,8 @@
     }
 
     .ctrl-btn {
-      width: 32px; height: 32px;
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
       border: none;
       background: transparent;
@@ -722,10 +872,24 @@
       transition: all 0.2s ease;
     }
 
-    .ctrl-btn:hover:not(:disabled) { background: var(--primary-soft); color: var(--primary); }
-    .ctrl-btn:disabled { opacity: 0.3; cursor: not-allowed; }
-    body.dark-slide .ctrl-btn { color: #CBD5E1; }
-    body.dark-slide .ctrl-btn:hover:not(:disabled) { background: rgba(117, 96, 220, 0.35); color: #FFFFFF; }
+    .ctrl-btn:hover:not(:disabled) {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .ctrl-btn:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+
+    body.dark-slide .ctrl-btn {
+      color: #CBD5E1;
+    }
+
+    body.dark-slide .ctrl-btn:hover:not(:disabled) {
+      background: rgba(117, 96, 220, 0.35);
+      color: #FFFFFF;
+    }
 
     .slide-counter {
       font-family: var(--font-mono);
@@ -742,7 +906,12 @@
       transition: all 0.2s ease;
     }
 
-    .slide-counter:hover { background: var(--primary); color: #FFFFFF; border-color: var(--primary); }
+    .slide-counter:hover {
+      background: var(--primary);
+      color: #FFFFFF;
+      border-color: var(--primary);
+    }
+
     body.dark-slide .slide-counter {
       background: rgba(20, 22, 32, 0.84);
       border-color: rgba(167, 139, 250, 0.28);
@@ -763,7 +932,10 @@
       transition: opacity 0.25s ease, visibility 0.25s ease;
     }
 
-    .overview-modal.open { opacity: 1; visibility: visible; }
+    .overview-modal.open {
+      opacity: 1;
+      visibility: visible;
+    }
 
     .overview-grid {
       max-width: 1200px;
@@ -784,7 +956,8 @@
       font-family: var(--font-body);
     }
 
-    .thumb-card:hover, .thumb-card.current {
+    .thumb-card:hover,
+    .thumb-card.current {
       border-color: var(--primary);
       box-shadow: 0 8px 20px rgba(117, 96, 220, 0.16);
       transform: translateY(-2px);
@@ -808,7 +981,11 @@
       cursor: zoom-out;
     }
 
-    .evidence-modal.open { opacity: 1; visibility: visible; }
+    .evidence-modal.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
     .evidence-modal img {
       max-width: 90vw;
       max-height: 78vh;
@@ -817,6 +994,7 @@
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
       background: #0F111A;
     }
+
     .evidence-modal figcaption {
       margin-top: 14px;
       font-family: var(--font-mono);
@@ -828,7 +1006,8 @@
     /* Toast */
     .toast {
       position: fixed;
-      top: 22px; right: 26px;
+      top: 22px;
+      right: 26px;
       z-index: 120;
       background: #141620;
       color: #FFFFFF;
@@ -847,49 +1026,83 @@
       transition: all 0.28s ease;
     }
 
-    .toast.show { opacity: 1; transform: translateY(0); }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
 
     @media (max-width: 980px) {
-      .slide { padding: 24px 18px 72px 18px; align-items: flex-start; }
-      .grid-4, .grid-3, .grid-2, .split-left, .split-right, .step-track, .overview-grid { grid-template-columns: 1fr; }
-      .step-progress-line { display: none; }
+      .slide {
+        padding: 24px 18px 72px 18px;
+        align-items: flex-start;
+      }
+
+      .grid-4,
+      .grid-3,
+      .grid-2,
+      .split-left,
+      .split-right,
+      .step-track,
+      .overview-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .step-progress-line {
+        display: none;
+      }
     }
   </style>
 </head>
+
 <body>
 
   <div class="ambient-bg"></div>
   <div class="ambient-grid"></div>
-  <div class="toast" id="toast"><i class="fa-solid fa-circle-check" style="color:#34D399;"></i><span id="toastMsg">Done!</span></div>
+  <div class="toast" id="toast"><i class="fa-solid fa-circle-check" style="color:#34D399;"></i><span
+      id="toastMsg">Done!</span></div>
 
   <main class="deck" id="deck">
 
     <!-- ==================== SLIDE 1: PROJECT TITLE ==================== -->
-    <section class="slide aurora-dark active" data-dark="true" data-eyebrow="01 · PROJECT TITLE" data-title="Project Title, Members & Section">
-      <div class="floating-orb" style="width:380px;height:380px;background:rgba(117,96,220,0.36);top:-70px;left:-40px;"></div>
-      <div class="floating-orb" style="width:340px;height:340px;background:rgba(16,185,129,0.22);bottom:-50px;right:40px;animation-delay:2.2s;"></div>
+    <section class="slide aurora-dark active" data-dark="true" data-eyebrow="01 · PROJECT TITLE"
+      data-title="Project Title, Members & Section">
+      <div class="floating-orb" style="width:380px;height:380px;background:rgba(117,96,220,0.36);top:-70px;left:-40px;">
+      </div>
+      <div class="floating-orb"
+        style="width:340px;height:340px;background:rgba(16,185,129,0.22);bottom:-50px;right:40px;animation-delay:2.2s;">
+      </div>
 
       <div class="slide-inner" style="gap:18px;">
-        <div class="reveal" style="--d:0; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px;">
+        <div class="reveal"
+          style="--d:0; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px;">
           <div style="display:flex; align-items:center; gap:14px;">
-            <div style="width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#7560DC,#5E48C8);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(117,96,220,0.48);padding:10px;">
-              <img src="assets/cdmento-mark-reverse.svg" alt="CdMento Logo" style="width:100%;height:100%;object-fit:contain;" />
+            <div
+              style="width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#7560DC,#5E48C8);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(117,96,220,0.48);padding:10px;">
+              <img src="assets/cdmento-mark-reverse.svg" alt="CdMento Logo"
+                style="width:100%;height:100%;object-fit:contain;" />
             </div>
             <div>
-              <div style="font-family:var(--font-display);font-size:21px;font-weight:800;color:#FFFFFF;">CdMento — Integrated Final Project</div>
-              <div class="mono" style="font-size:11.5px;color:#C4B5FD;letter-spacing:0.07em;">COLEGIO DE MONTALBAN · INSTITUTE OF COMPUTING STUDIES · BSIT-3B · AY 2026–2027</div>
+              <div style="font-family:var(--font-display);font-size:21px;font-weight:800;color:#FFFFFF;">CdMento —
+                Integrated Final Project</div>
+              <div class="mono" style="font-size:11.5px;color:#C4B5FD;letter-spacing:0.07em;">COLEGIO DE MONTALBAN ·
+                INSTITUTE OF COMPUTING STUDIES · BSIT-3B · AY 2026–2027</div>
             </div>
           </div>
-          <span class="pill pill-glass mono" style="font-size:11.5px;"><i class="fa-solid fa-globe" style="color:#34D399;"></i> cdmento-study-7.vercel.app</span>
+          <span class="pill pill-glass mono" style="font-size:11.5px;"><i class="fa-solid fa-globe"
+              style="color:#34D399;"></i> cdmento-study-7.vercel.app</span>
         </div>
 
         <h1 class="hero-title reveal" style="--d:1; max-width:980px;">
-          CdMento — Your Space to Understand:<br /><span class="gradient-text">AI-Powered PWA for Source-Grounded Study &amp; Scholarly Search</span>
+          CdMento — Your Space to Understand:<br /><span class="gradient-text">AI-Powered PWA for Source-Grounded Study
+            &amp; Scholarly Search</span>
         </h1>
 
-        <div class="reveal" style="--d:2; background:rgba(255,255,255,0.06); border:1px solid rgba(167,139,250,0.24); border-radius:16px; padding:16px 20px;">
-          <div class="mono" style="font-size:11px; color:#C4B5FD; letter-spacing:0.08em; margin-bottom:10px;">BSIT-3B PROJECT MEMBERS</div>
-          <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:8px 14px; font-size:13.5px; font-weight:600; color:#F1F5F9;">
+        <div class="reveal"
+          style="--d:2; background:rgba(255,255,255,0.06); border:1px solid rgba(167,139,250,0.24); border-radius:16px; padding:16px 20px;">
+          <div class="mono" style="font-size:11px; color:#C4B5FD; letter-spacing:0.08em; margin-bottom:10px;">BSIT-3B
+            PROJECT MEMBERS</div>
+          <div
+            style="display:grid; grid-template-columns:repeat(4,1fr); gap:8px 14px; font-size:13.5px; font-weight:600; color:#F1F5F9;">
             <div>Armillo, Joshua Dave C.</div>
             <div>Dio, Peter</div>
             <div>Larga, CJ T.</div>
@@ -899,14 +1112,17 @@
             <div>Pepito, Jefferson A.</div>
             <div>Tarcenio, Lorraine P.</div>
           </div>
-          <div class="mono" style="font-size:11px; color:#94A3B8; margin-top:10px; border-top:1px solid rgba(255,255,255,0.08); padding-top:8px;">
-            Instructors: A. F. E. Fermin · M. R. Mades · C. C. Lamadora · J. L. Pascual · G. A. Flores
+          <div class="mono"
+            style="font-size:11px; color:#94A3B8; margin-top:10px; border-top:1px solid rgba(255,255,255,0.08); padding-top:8px; line-height:1.5;">
+            Instructors: Anndrea Fatimah E. Fermin &middot; Michael R. Mades &middot; Cherilyn C. Lamadora &middot; Jonathan L. Pascual &middot; Gretchen A. Flores
           </div>
         </div>
 
         <div class="reveal" style="--d:3; display:flex; align-items:center; flex-wrap:wrap; gap:12px;">
-          <button type="button" class="btn-glow" id="startPresBtn"><span>Start Defense Deck</span><i class="fa-solid fa-arrow-right"></i></button>
-          <a class="btn-soft" href="https://cdmento-study-7.vercel.app/" target="_blank" rel="noopener noreferrer" style="padding:13px 22px; border-radius:13px; background:rgba(255,255,255,0.08); border-color:rgba(167,139,250,0.35); color:#FFFFFF; text-decoration:none; font-family:var(--font-display); font-size:15px; font-weight:700;">
+          <button type="button" class="btn-glow" id="startPresBtn"><span>Start Defense Deck</span><i
+              class="fa-solid fa-arrow-right"></i></button>
+          <a class="btn-soft" href="https://cdmento-study-7.vercel.app/" target="_blank" rel="noopener noreferrer"
+            style="padding:13px 22px; border-radius:13px; background:rgba(255,255,255,0.08); border-color:rgba(167,139,250,0.35); color:#FFFFFF; text-decoration:none; font-family:var(--font-display); font-size:15px; font-weight:700;">
             <span>Open Live Production App</span><span>↗</span>
           </a>
           <span class="mono" style="font-size:11.5px; color:#94A3B8;">← → Navigate · Press G for 18-slide grid</span>
@@ -924,18 +1140,26 @@
 
         <div class="grid-2 reveal" style="--d:1">
           <div class="card accent-top" style="--accent:var(--primary);">
-            <div class="icon-box" style="background:var(--primary-soft); color:var(--primary);"><i class="fa-solid fa-layer-group"></i></div>
-            <h3 style="font-family:var(--font-display); font-size:18px; font-weight:800; margin-bottom:8px;">Current Academic Workflow</h3>
+            <div class="icon-box" style="background:var(--primary-soft); color:var(--primary);"><i
+                class="fa-solid fa-layer-group"></i></div>
+            <h3 style="font-family:var(--font-display); font-size:18px; font-weight:800; margin-bottom:8px;">Current
+              Academic Workflow</h3>
             <p style="font-size:14px; color:var(--ink-muted); line-height:1.6;">
-              Undergraduate students juggle lecture PDFs, Word handouts, scanned images, separate note editors, standalone flashcard apps, timers, and web browsers—breaking focus and separating study materials from active recall.
+              Undergraduate students juggle lecture PDFs, Word handouts, scanned images, separate note editors,
+              standalone flashcard apps, timers, and web browsers—breaking focus and separating study materials from
+              active recall.
             </p>
           </div>
 
           <div class="card accent-top" style="--accent:var(--sky);">
-            <div class="icon-box" style="background:var(--sky-soft); color:var(--sky);"><i class="fa-solid fa-magnifying-glass"></i></div>
-            <h3 style="font-family:var(--font-display); font-size:18px; font-weight:800; margin-bottom:8px;">Existing Manual &amp; AI Limitations</h3>
+            <div class="icon-box" style="background:var(--sky-soft); color:var(--sky);"><i
+                class="fa-solid fa-magnifying-glass"></i></div>
+            <h3 style="font-family:var(--font-display); font-size:18px; font-weight:800; margin-bottom:8px;">Existing
+              Manual &amp; AI Limitations</h3>
             <p style="font-size:14px; color:var(--ink-muted); line-height:1.6;">
-              Converting dense readings into reviewers, quizzes, and APA/IEEE citations manually is slow. General AI chatbots guess answers without page grounding, while third-party cloud OCR tools expose private documents externally.
+              Converting dense readings into reviewers, quizzes, and APA/IEEE citations manually is slow. General AI
+              chatbots guess answers without page grounding, while third-party cloud OCR tools expose private documents
+              externally.
             </p>
           </div>
         </div>
@@ -943,7 +1167,8 @@
         <div class="grid-4 reveal" style="--d:2">
           <div class="card" style="padding:16px; background:var(--rose-soft); border-color:#FECDD3;">
             <div class="mono" style="font-size:11px; font-weight:700; color:var(--rose);">GAP 01</div>
-            <div style="font-weight:700; font-size:14.5px; margin-top:4px; color:#881337;">App &amp; Tab Fragmentation</div>
+            <div style="font-weight:700; font-size:14.5px; margin-top:4px; color:#881337;">App &amp; Tab Fragmentation
+            </div>
           </div>
           <div class="card" style="padding:16px; background:var(--amber-soft); border-color:#FDE68A;">
             <div class="mono" style="font-size:11px; font-weight:700; color:var(--amber-deep);">GAP 02</div>
@@ -955,7 +1180,8 @@
           </div>
           <div class="card" style="padding:16px; background:var(--emerald-soft); border-color:#A7F3D0;">
             <div class="mono" style="font-size:11px; font-weight:700; color:var(--emerald);">GAP 04</div>
-            <div style="font-weight:700; font-size:14.5px; margin-top:4px; color:#064E3B;">Cloud OCR Privacy &amp; UX</div>
+            <div style="font-weight:700; font-size:14.5px; margin-top:4px; color:#064E3B;">Cloud OCR Privacy &amp; UX
+            </div>
           </div>
         </div>
       </div>
@@ -971,26 +1197,46 @@
 
         <div class="split-left reveal" style="--d:1">
           <div class="card accent-top" style="--accent:var(--rose);">
-            <span class="mono" style="font-size:11.5px; font-weight:700; color:var(--rose);">STATEMENT OF THE PROBLEM (SEC. 1.3)</span>
+            <span class="mono" style="font-size:11.5px; font-weight:700; color:var(--rose);">STATEMENT OF THE PROBLEM
+              (SEC. 1.3)</span>
             <ul class="clean-list" style="margin-top:12px;">
-              <li><span class="tag-badge" style="background:var(--rose-soft); color:var(--rose);">P1</span><span><strong>Tool Fragmentation:</strong> Disconnected PDF viewers, notes, flashcards, quizzes, mind maps, and timers.</span></li>
-              <li><span class="tag-badge" style="background:var(--rose-soft); color:var(--rose);">P2</span><span><strong>Active-Recall Friction:</strong> High manual effort to turn readings into reviewers and practice items.</span></li>
-              <li><span class="tag-badge" style="background:var(--rose-soft); color:var(--rose);">P3</span><span><strong>Unverifiable AI Outputs:</strong> Chatbots lack source-ID grounding and scholarly verification links.</span></li>
-              <li><span class="tag-badge" style="background:var(--rose-soft); color:var(--rose);">P4</span><span><strong>Privacy &amp; Ergonomics:</strong> External OCR risks document privacy; rigid layouts hinder mobile study.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--rose-soft); color:var(--rose);">P1</span><span><strong>Tool
+                    Fragmentation:</strong> Disconnected PDF viewers, notes, flashcards, quizzes, mind maps, and
+                  timers.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--rose-soft); color:var(--rose);">P2</span><span><strong>Active-Recall
+                    Friction:</strong> High manual effort to turn readings into reviewers and practice items.</span>
+              </li>
+              <li><span class="tag-badge"
+                  style="background:var(--rose-soft); color:var(--rose);">P3</span><span><strong>Unverifiable AI
+                    Outputs:</strong> Chatbots lack source-ID grounding and scholarly verification links.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--rose-soft); color:var(--rose);">P4</span><span><strong>Privacy &amp;
+                    Ergonomics:</strong> External OCR risks document privacy; rigid layouts hinder mobile study.</span>
+              </li>
             </ul>
-            <div style="margin-top:14px; padding:10px 12px; background:var(--primary-soft); border-radius:10px; font-size:13px; color:var(--ink-heading);">
-              <strong>General Objective:</strong> Build CdMento as an account-scoped, responsive, source-grounded PWA unifying study processing, active recall, and scholarly search behind FastAPI.
+            <div
+              style="margin-top:14px; padding:10px 12px; background:var(--primary-soft); border-radius:10px; font-size:13px; color:var(--ink-heading);">
+              <strong>General Objective:</strong> Build CdMento as an account-scoped, responsive, source-grounded PWA
+              unifying study processing, active recall, and scholarly search behind FastAPI.
             </div>
           </div>
 
           <div class="card accent-top" style="--accent:var(--primary);">
-            <span class="mono" style="font-size:11.5px; font-weight:700; color:var(--primary);">SPECIFIC OBJECTIVES (SEC. 1.4)</span>
+            <span class="mono" style="font-size:11.5px; font-weight:700; color:var(--primary);">SPECIFIC OBJECTIVES
+              (SEC. 1.4)</span>
             <ul class="clean-list" style="margin-top:12px;">
-              <li><span class="tag-badge">OBJ 1</span><span>Specify <strong>19 FRs</strong>, <strong>10 NFRs</strong>, use cases, process flows, and RTM aligned to the codebase.</span></li>
-              <li><span class="tag-badge">OBJ 2</span><span>Implement a responsive, installable <strong>React 19 PWA</strong> (manifest, SW, Light/Dark, WCAG-oriented controls).</span></li>
-              <li><span class="tag-badge">OBJ 3</span><span>Develop an <strong>88-route FastAPI</strong> backend with chunked uploads, CPU RapidOCR, TipTap, PyFSRS v6, and quizzes.</span></li>
-              <li><span class="tag-badge">OBJ 4</span><span>Integrate <strong>Cloud Firestore + SQLite parity</strong>, private storage, Brevo email, multi-AI failover, and MentoSearch.</span></li>
-              <li><span class="tag-badge">OBJ 5</span><span>Verify bearer auth, <strong>bcrypt/scrypt</strong>, <strong>SHA-256</strong> tokens, Pydantic v2 validation, CAS, and secret isolation.</span></li>
+              <li><span class="tag-badge">OBJ 1</span><span>Specify <strong>19 FRs</strong>, <strong>10 NFRs</strong>,
+                  use cases, process flows, and RTM aligned to the codebase.</span></li>
+              <li><span class="tag-badge">OBJ 2</span><span>Implement a responsive, installable <strong>React 19
+                    PWA</strong> (manifest, SW, Light/Dark, WCAG-oriented controls).</span></li>
+              <li><span class="tag-badge">OBJ 3</span><span>Develop an <strong>88-route FastAPI</strong> backend with
+                  chunked uploads, CPU RapidOCR, TipTap, PyFSRS v6, and quizzes.</span></li>
+              <li><span class="tag-badge">OBJ 4</span><span>Integrate <strong>Cloud Firestore + SQLite parity</strong>,
+                  private storage, Brevo email, multi-AI failover, and MentoSearch.</span></li>
+              <li><span class="tag-badge">OBJ 5</span><span>Verify bearer auth, <strong>bcrypt/scrypt</strong>,
+                  <strong>SHA-256</strong> tokens, Pydantic v2 validation, CAS, and secret isolation.</span></li>
             </ul>
           </div>
         </div>
@@ -998,7 +1244,8 @@
     </section>
 
     <!-- ==================== SLIDE 4: PROJECT SCOPE AND LIMITATIONS ==================== -->
-    <section class="slide" data-eyebrow="04 · SCOPE & LIMITATIONS" data-title="Coverage, Target Users & Honest Limitations">
+    <section class="slide" data-eyebrow="04 · SCOPE & LIMITATIONS"
+      data-title="Coverage, Target Users & Honest Limitations">
       <div class="slide-inner">
         <div class="reveal" style="--d:0">
           <div class="eyebrow"><i class="fa-solid fa-sliders"></i> PROJECT SCOPE &amp; LIMITATIONS (TABLE 1.1)</div>
@@ -1008,26 +1255,47 @@
 
         <div class="grid-2 reveal" style="--d:1">
           <div class="card accent-top" style="--accent:var(--emerald);">
-            <h3 style="font-family:var(--font-display); font-size:18px; font-weight:800; color:var(--emerald); margin-bottom:12px;">
+            <h3
+              style="font-family:var(--font-display); font-size:18px; font-weight:800; color:var(--emerald); margin-bottom:12px;">
               <i class="fa-solid fa-circle-check" style="margin-right:8px;"></i>In Scope (Implemented &amp; Verified)
             </h3>
             <ul class="clean-list">
-              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">AUTH</span><span>Google OAuth ID tokens &amp; email/password accounts with Brevo verification/reset (plus local SQLite demo mode).</span></li>
-              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">INGEST</span><span>3.5 MB chunked uploads (up to 10 MiB) for PDF (&le;1,000 pages), DOCX (&le;50 MiB), TXT, and CPU RapidOCR.</span></li>
-              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">STUDY</span><span>TipTap notes, Reviewer Studio, cited AI Chat, PyFSRS v6 flashcards, Practice/Exam quizzes, React Flow maps, Focus &amp; Tasks.</span></li>
-              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">SEARCH</span><span>MentoSearch across 6 scholarly APIs + optional Google Scholar, year filter, APA/IEEE/MLA copy, and <code>/admin</code> console.</span></li>
+              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">AUTH</span><span>Google
+                  OAuth ID tokens &amp; email/password accounts with Brevo verification/reset (plus local SQLite demo
+                  mode).</span></li>
+              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">INGEST</span><span>3.5
+                  MB chunked uploads (up to 10 MiB) for PDF (&le;1,000 pages), DOCX (&le;50 MiB), TXT, and CPU
+                  RapidOCR.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--emerald-soft); color:#065F46;">STUDY</span><span>TipTap notes, Reviewer
+                  Studio, cited AI Chat, PyFSRS v6 flashcards, Practice/Exam quizzes, React Flow maps, Focus &amp;
+                  Tasks.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--emerald-soft); color:#065F46;">SEARCH</span><span>MentoSearch across 6
+                  scholarly APIs + optional Google Scholar, year filter, APA/IEEE/MLA copy, and <code>/admin</code>
+                  console.</span></li>
             </ul>
           </div>
 
           <div class="card accent-top" style="--accent:var(--amber-deep);">
-            <h3 style="font-family:var(--font-display); font-size:18px; font-weight:800; color:var(--amber-deep); margin-bottom:12px;">
-              <i class="fa-solid fa-triangle-exclamation" style="margin-right:8px;"></i>Explicit Exclusions &amp; Limitations
+            <h3
+              style="font-family:var(--font-display); font-size:18px; font-weight:800; color:var(--amber-deep); margin-bottom:12px;">
+              <i class="fa-solid fa-triangle-exclamation" style="margin-right:8px;"></i>Explicit Exclusions &amp;
+              Limitations
             </h3>
             <ul class="clean-list">
-              <li><span class="tag-badge" style="background:var(--amber-soft); color:#92400E;">NO COLLAB</span><span>Single-owner account scope—no real-time multi-user editing, LMS gradebooks, or audio/video transcription.</span></li>
-              <li><span class="tag-badge" style="background:var(--amber-soft); color:#92400E;">CPU OCR</span><span>RapidOCR runs on server CPU (never client device), bounded by OCR page/serverless time limits.</span></li>
-              <li><span class="tag-badge" style="background:var(--amber-soft); color:#92400E;">CONFIG</span><span>AI generation and Google Scholar require server-side API keys; Semantic Scholar can rate-limit shared IPs.</span></li>
-              <li><span class="tag-badge" style="background:var(--amber-soft); color:#92400E;">SERVERLESS</span><span>Without managed Redis, rate limits are instance-local; Spark Firestore enforces daily read/write quotas.</span></li>
+              <li><span class="tag-badge" style="background:var(--amber-soft); color:#92400E;">NO
+                  COLLAB</span><span>Single-owner account scope—no real-time multi-user editing, LMS gradebooks, or
+                  audio/video transcription.</span></li>
+              <li><span class="tag-badge" style="background:var(--amber-soft); color:#92400E;">CPU
+                  OCR</span><span>RapidOCR runs on server CPU (never client device), bounded by OCR page/serverless time
+                  limits.</span></li>
+              <li><span class="tag-badge" style="background:var(--amber-soft); color:#92400E;">CONFIG</span><span>AI
+                  generation and Google Scholar require server-side API keys; Semantic Scholar can rate-limit shared
+                  IPs.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--amber-soft); color:#92400E;">SERVERLESS</span><span>Without managed Redis,
+                  rate limits are instance-local; Spark Firestore enforces daily read/write quotas.</span></li>
             </ul>
           </div>
         </div>
@@ -1037,54 +1305,73 @@
     <!-- ==================== SLIDE 5: PROPOSED SYSTEM OVERVIEW ==================== -->
     <section class="slide" data-eyebrow="05 · SYSTEM OVERVIEW" data-title="Proposed System Overview & 6 BSIT Subjects">
       <div class="slide-inner">
-        <div class="reveal" style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+        <div class="reveal"
+          style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
           <div>
             <div class="eyebrow"><i class="fa-solid fa-cubes"></i> PROPOSED SYSTEM OVERVIEW</div>
             <h2 class="headline">CdMento: Six BSIT Subjects in One Integrated PWA</h2>
             <p class="subcopy" style="margin-top:6px;">Account-scoped React 19 PWA + FastAPI study workspace built for students, researchers, and admins to unify source reading, FSRS v6 active recall, and cited research.</p>
           </div>
-          <button type="button" class="btn-soft" data-zoom="assets/ui_01_workspace_home.png" data-cap="Live Production Authenticated Home Workspace (/workspace)">
+          <button type="button" class="btn-soft" data-zoom="assets/ui_01_workspace_home.png"
+            data-cap="Live Production Authenticated Home Workspace (/workspace)">
             <i class="fa-solid fa-magnifying-glass-plus"></i> Live Workspace View
           </button>
         </div>
 
         <div class="grid-3 reveal" style="--d:1">
           <div class="card accent-top" style="--accent:var(--primary);">
-            <div class="mono" style="font-size:11px; font-weight:700; color:var(--primary);">INFORMATION MANAGEMENT</div>
-            <h3 style="font-family:var(--font-display); font-size:16.5px; font-weight:800; margin:6px 0;">Notebook &amp; Research Flows</h3>
-            <p style="font-size:13px; color:var(--ink-muted);">Account-scoped notebooks, source ingestion, MentoSearch briefs, and full workspace JSON export/import.</p>
+            <div class="mono" style="font-size:11px; font-weight:700; color:var(--primary);">INFORMATION MANAGEMENT
+            </div>
+            <h3 style="font-family:var(--font-display); font-size:16.5px; font-weight:800; margin:6px 0;">Notebook &amp;
+              Research Flows</h3>
+            <p style="font-size:13px; color:var(--ink-muted);">Account-scoped notebooks, source ingestion, MentoSearch
+              briefs, and full workspace JSON export/import.</p>
           </div>
           <div class="card accent-top" style="--accent:var(--emerald);">
-            <div class="mono" style="font-size:11px; font-weight:700; color:var(--emerald);">INFO ASSURANCE &amp; SECURITY</div>
-            <h3 style="font-family:var(--font-display); font-size:16.5px; font-weight:800; margin:6px 0;">Zero-Trust API Boundary</h3>
-            <p style="font-size:13px; color:var(--ink-muted);">HTTPBearer auth, bcrypt/scrypt, SHA-256 tokens, RBAC, Pydantic validation, and CSP/HSTS/COOP headers.</p>
+            <div class="mono" style="font-size:11px; font-weight:700; color:var(--emerald);">INFO ASSURANCE &amp;
+              SECURITY</div>
+            <h3 style="font-family:var(--font-display); font-size:16.5px; font-weight:800; margin:6px 0;">Zero-Trust API
+              Boundary</h3>
+            <p style="font-size:13px; color:var(--ink-muted);">HTTPBearer auth, bcrypt/scrypt, SHA-256 tokens, RBAC,
+              Pydantic validation, and CSP/HSTS/COOP headers.</p>
           </div>
           <div class="card accent-top" style="--accent:var(--violet);">
-            <div class="mono" style="font-size:11px; font-weight:700; color:var(--violet);">HUMAN-COMPUTER INTERACTION</div>
-            <h3 style="font-family:var(--font-display); font-size:16.5px; font-weight:800; margin:6px 0;">User-Centered Study UI</h3>
-            <p style="font-size:13px; color:var(--ink-muted);">Figma prototype, Light/Dark themes, 5 accent palettes, Guest Playground, and SUS assessment protocol.</p>
+            <div class="mono" style="font-size:11px; font-weight:700; color:var(--violet);">HUMAN-COMPUTER INTERACTION
+            </div>
+            <h3 style="font-family:var(--font-display); font-size:16.5px; font-weight:800; margin:6px 0;">User-Centered
+              Study UI</h3>
+            <p style="font-size:13px; color:var(--ink-muted);">Figma prototype, Light/Dark themes, 5 accent palettes,
+              Guest Playground, and SUS assessment protocol.</p>
           </div>
           <div class="card accent-top" style="--accent:var(--sky);">
-            <div class="mono" style="font-size:11px; font-weight:700; color:var(--sky);">INTEGRATIVE PROG. &amp; TECH 2</div>
-            <h3 style="font-family:var(--font-display); font-size:16.5px; font-weight:800; margin:6px 0;">88-Route FastAPI &amp; Gateways</h3>
-            <p style="font-size:13px; color:var(--ink-muted);">OpenAPI /docs, Postman CRUD collection, Brevo mail, Scholar APIs, and multi-provider AI failover.</p>
+            <div class="mono" style="font-size:11px; font-weight:700; color:var(--sky);">INTEGRATIVE PROG. &amp; TECH 2
+            </div>
+            <h3 style="font-family:var(--font-display); font-size:16.5px; font-weight:800; margin:6px 0;">88-Route
+              FastAPI &amp; Gateways</h3>
+            <p style="font-size:13px; color:var(--ink-muted);">OpenAPI /docs, Postman CRUD collection, Brevo mail,
+              Scholar APIs, and multi-provider AI failover.</p>
           </div>
           <div class="card accent-top" style="--accent:var(--amber-deep);">
             <div class="mono" style="font-size:11px; font-weight:700; color:var(--amber-deep);">ADVANCED DBMS</div>
-            <h3 style="font-family:var(--font-display); font-size:16.5px; font-weight:800; margin:6px 0;">Firestore + SQLite WAL Parity</h3>
-            <p style="font-size:13px; color:var(--ink-muted);">Hierarchical NoSQL isolation, transactional CAS revision locking (409), and >150 KB payload chunking.</p>
+            <h3 style="font-family:var(--font-display); font-size:16.5px; font-weight:800; margin:6px 0;">Firestore +
+              SQLite WAL Parity</h3>
+            <p style="font-size:13px; color:var(--ink-muted);">Hierarchical NoSQL isolation, transactional CAS revision
+              locking (409), and >150 KB payload chunking.</p>
           </div>
           <div class="card accent-top" style="--accent:var(--rose);">
             <div class="mono" style="font-size:11px; font-weight:700; color:var(--rose);">APPLICATION DEVELOPMENT</div>
-            <h3 style="font-family:var(--font-display); font-size:16.5px; font-weight:800; margin:6px 0;">Installable React 19 PWA</h3>
-            <p style="font-size:13px; color:var(--ink-muted);">React 19 + TypeScript + Vite 8 + Tailwind 4, manifest.webmanifest, sw.js, Docker, and Vercel hosting.</p>
+            <h3 style="font-family:var(--font-display); font-size:16.5px; font-weight:800; margin:6px 0;">Installable
+              React 19 PWA</h3>
+            <p style="font-size:13px; color:var(--ink-muted);">React 19 + TypeScript + Vite 8 + Tailwind 4,
+              manifest.webmanifest, sw.js, Docker, and Vercel hosting.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ==================== SLIDE 6: SYSTEM REQUIREMENTS AND USER ROLES ==================== -->
-    <section class="slide" data-eyebrow="06 · REQUIREMENTS & ROLES" data-title="Functional/Non-Functional Requirements & User Roles">
+    <section class="slide" data-eyebrow="06 · REQUIREMENTS & ROLES"
+      data-title="Functional/Non-Functional Requirements & User Roles">
       <div class="slide-inner">
         <div class="reveal" style="--d:0">
           <div class="eyebrow"><i class="fa-solid fa-list-check"></i> CHAPTER 2 · REQUIREMENTS &amp; ACCESS LEVELS</div>
@@ -1093,27 +1380,53 @@
 
         <div class="split-left reveal" style="--d:1">
           <div class="card accent-top" style="--accent:var(--primary);">
-            <span class="mono" style="font-size:11.5px; font-weight:700; color:var(--primary);">REQUIREMENTS MATRIX (TABLES 2.2 &amp; 2.3)</span>
+            <span class="mono" style="font-size:11.5px; font-weight:700; color:var(--primary);">REQUIREMENTS MATRIX
+              (TABLES 2.2 &amp; 2.3)</span>
             <ul class="clean-list" style="margin-top:10px;">
-              <li><span class="tag-badge">FR 01–04</span><span>Google OAuth, Email/Password signup, Brevo verify/reset (24h/1h TTL), bearer sessions &amp; profile customization.</span></li>
-              <li><span class="tag-badge">FR 05–08</span><span>Notebooks, chunked uploads, PDF/DOCX/TXT + RapidOCR extraction, and TipTap rich-text notes.</span></li>
-              <li><span class="tag-badge">FR 09–15</span><span>Cited AI Chat, Reviewer Studio, PyFSRS flashcards, Practice/Exam quizzes, React Flow maps, MentoSearch &amp; Focus.</span></li>
-              <li><span class="tag-badge">FR 16–19</span><span>JSON backup export/import, feedback tickets, admin KPIs/logs, and user moderation.</span></li>
-              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">NFR 01–10</span><span>Server secret isolation, <code>users/{uid}</code> privacy, 3.5 MB chunking, CAS reliability, and PWA compatibility.</span></li>
+              <li><span class="tag-badge">FR 01–04</span><span>Google OAuth, Email/Password signup, Brevo verify/reset
+                  (24h/1h TTL), bearer sessions &amp; profile customization.</span></li>
+              <li><span class="tag-badge">FR 05–08</span><span>Notebooks, chunked uploads, PDF/DOCX/TXT + RapidOCR
+                  extraction, and TipTap rich-text notes.</span></li>
+              <li><span class="tag-badge">FR 09–15</span><span>Cited AI Chat, Reviewer Studio, PyFSRS flashcards,
+                  Practice/Exam quizzes, React Flow maps, MentoSearch &amp; Focus.</span></li>
+              <li><span class="tag-badge">FR 16–19</span><span>JSON backup export/import, feedback tickets, admin
+                  KPIs/logs, and user moderation.</span></li>
+              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">NFR
+                  01–10</span><span>Server secret isolation, <code>users/{uid}</code> privacy, 3.5 MB chunking, CAS
+                  reliability, and PWA compatibility.</span></li>
             </ul>
           </div>
 
           <div class="card accent-top" style="--accent:var(--sky);">
-            <span class="mono" style="font-size:11.5px; font-weight:700; color:var(--sky);">STAKEHOLDER ACCESS LEVELS (TABLE 2.1)</span>
+            <span class="mono" style="font-size:11.5px; font-weight:700; color:var(--sky);">STAKEHOLDER ACCESS LEVELS
+              (TABLE 2.1)</span>
             <table class="tbl" style="margin-top:8px;">
               <thead>
-                <tr><th>Role / Actor</th><th>Access Boundary</th></tr>
+                <tr>
+                  <th>Role / Actor</th>
+                  <th>Access Boundary</th>
+                </tr>
               </thead>
               <tbody>
-                <tr><td><strong>Guest Visitor</strong></td><td>Public landing &amp; no-login Interactive Playground (<code>#preview</code>); zero private DB writes.</td></tr>
-                <tr><td><strong>Student / Learner</strong></td><td><code>Depends(user)</code> — full CRUD scoped strictly to own <code>users/{uid}/*</code> records (63 routes).</td></tr>
-                <tr><td><strong>Researcher</strong></td><td>Inherits Learner access + MentoSearch 6-index scholarly discovery &amp; citation exports.</td></tr>
-                <tr><td><strong>Workspace Admin</strong></td><td><code>Depends(check_admin)</code> — 11 <code>/admin/*</code> routes for KPIs, user roles, logs &amp; tickets.</td></tr>
+                <tr>
+                  <td><strong>Guest Visitor</strong></td>
+                  <td>Public landing &amp; no-login Interactive Playground (<code>#preview</code>); zero private DB
+                    writes.</td>
+                </tr>
+                <tr>
+                  <td><strong>Student / Learner</strong></td>
+                  <td><code>Depends(user)</code> — full CRUD scoped strictly to own <code>users/{uid}/*</code> records
+                    (63 routes).</td>
+                </tr>
+                <tr>
+                  <td><strong>Researcher</strong></td>
+                  <td>Inherits Learner access + MentoSearch 6-index scholarly discovery &amp; citation exports.</td>
+                </tr>
+                <tr>
+                  <td><strong>Workspace Admin</strong></td>
+                  <td><code>Depends(check_admin)</code> — 11 <code>/admin/*</code> routes for KPIs, user roles, logs
+                    &amp; tickets.</td>
+                </tr>
               </tbody>
             </table>
           </div>
@@ -1122,86 +1435,124 @@
     </section>
 
     <!-- ==================== SLIDE 7: SYSTEM ARCHITECTURE ==================== -->
-    <section class="slide" data-eyebrow="07 · SYSTEM ARCHITECTURE" data-title="Three-Tier Architecture & External Integrations">
+    <section class="slide" data-eyebrow="07 · SYSTEM ARCHITECTURE"
+      data-title="Three-Tier Architecture & External Integrations">
       <div class="slide-inner" style="gap:14px;">
-        <div class="reveal" style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+        <div class="reveal"
+          style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
           <div>
             <div class="eyebrow"><i class="fa-solid fa-sitemap"></i> CHAPTER 2 &amp; 3 · SYSTEM ARCHITECTURE</div>
             <h2 class="headline">React 19 PWA → FastAPI Security Boundary → Cloud Services</h2>
           </div>
-          <button type="button" class="btn-soft" data-zoom="assets/fig2_3_architecture.png" data-cap="Figure 2.3 — CdMento Technical System Architecture Diagram">
+          <button type="button" class="btn-soft" data-zoom="assets/fig2_3_architecture.png"
+            data-cap="Figure 2.3 — CdMento Technical System Architecture Diagram">
             <i class="fa-solid fa-magnifying-glass-plus"></i> View Figure 2.3 Diagram
           </button>
         </div>
 
         <div class="card reveal" style="--d:1; padding:18px 22px;">
-          <svg viewBox="0 0 1120 390" style="width:100%; height:auto; display:block;" aria-label="CdMento Animated System Architecture">
+          <svg viewBox="0 0 1120 390" style="width:100%; height:auto; display:block;"
+            aria-label="CdMento Animated System Architecture">
             <defs>
               <filter id="glowPrimary" x="-40%" y="-40%" width="180%" height="180%">
-                <feGaussianBlur stdDeviation="4" result="blur"/>
-                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                <feGaussianBlur stdDeviation="4" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
               </filter>
             </defs>
 
-            <rect x="275" y="12" width="565" height="292" rx="18" fill="#FAFBFE" stroke="#B9AFF0" stroke-width="2" stroke-dasharray="7 6"/>
-            <text x="296" y="36" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#7560DC">Python 3.12 FastAPI Backend · Vercel Serverless (/api/v1 · 88 Routes)</text>
+            <rect x="275" y="12" width="565" height="292" rx="18" fill="#FAFBFE" stroke="#B9AFF0" stroke-width="2"
+              stroke-dasharray="7 6" />
+            <text x="296" y="36" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#7560DC">Python
+              3.12 FastAPI Backend · Vercel Serverless (/api/v1 · 88 Routes)</text>
 
-            <path d="M 225 74 C 295 74, 330 108, 360 128" fill="none" stroke="#9A88F2" stroke-width="2"/>
-            <path d="M 225 162 L 298 162" fill="none" stroke="#7560DC" stroke-width="2.6" class="dash-flow"/>
-            <path d="M 125 224 L 125 198" fill="none" stroke="#0EA5E9" stroke-width="2"/>
+            <path d="M 225 74 C 295 74, 330 108, 360 128" fill="none" stroke="#9A88F2" stroke-width="2" />
+            <path d="M 225 162 L 298 162" fill="none" stroke="#7560DC" stroke-width="2.6" class="dash-flow" />
+            <path d="M 125 224 L 125 198" fill="none" stroke="#0EA5E9" stroke-width="2" />
 
-            <path d="M 498 144 C 540 144, 545 82, 588 82" fill="none" stroke="#7560DC" stroke-width="2.2"/>
-            <path d="M 498 162 L 588 162" fill="none" stroke="#0EA5E9" stroke-width="2.6" class="dash-flow"/>
-            <path d="M 498 180 C 540 180, 545 248, 588 248" fill="none" stroke="#D97706" stroke-width="2.2"/>
+            <path d="M 498 144 C 540 144, 545 82, 588 82" fill="none" stroke="#7560DC" stroke-width="2.2" />
+            <path d="M 498 162 L 588 162" fill="none" stroke="#0EA5E9" stroke-width="2.6" class="dash-flow" />
+            <path d="M 498 180 C 540 180, 545 248, 588 248" fill="none" stroke="#D97706" stroke-width="2.2" />
 
-            <path d="M 812 82 C 850 82, 855 144, 888 144" fill="none" stroke="#7560DC" stroke-width="2"/>
-            <path d="M 812 162 L 888 162" fill="none" stroke="#0EA5E9" stroke-width="2.6" class="dash-flow"/>
-            <path d="M 812 248 C 850 248, 855 180, 888 180" fill="none" stroke="#D97706" stroke-width="2"/>
-            <path d="M 398 200 L 398 324" fill="none" stroke="#10B981" stroke-width="2.2" stroke-dasharray="5 5"/>
+            <path d="M 812 82 C 850 82, 855 144, 888 144" fill="none" stroke="#7560DC" stroke-width="2" />
+            <path d="M 812 162 L 888 162" fill="none" stroke="#0EA5E9" stroke-width="2.6" class="dash-flow" />
+            <path d="M 812 248 C 850 248, 855 180, 888 180" fill="none" stroke="#D97706" stroke-width="2" />
+            <path d="M 398 200 L 398 324" fill="none" stroke="#10B981" stroke-width="2.2" stroke-dasharray="5 5" />
 
-            <circle r="5" fill="#7560DC" filter="url(#glowPrimary)"><animateMotion dur="2.5s" repeatCount="indefinite" path="M 225 74 C 295 74, 330 108, 360 128"/></circle>
-            <circle r="5.5" fill="#7560DC" filter="url(#glowPrimary)"><animateMotion dur="1.7s" repeatCount="indefinite" path="M 225 162 L 298 162"/></circle>
-            <circle r="5" fill="#8B5CF6"><animateMotion dur="2.1s" begin="0.3s" repeatCount="indefinite" path="M 498 144 C 540 144, 545 82, 588 82"/></circle>
-            <circle r="5.5" fill="#0EA5E9"><animateMotion dur="1.9s" begin="0.6s" repeatCount="indefinite" path="M 498 162 L 588 162"/></circle>
-            <circle r="5" fill="#D97706"><animateMotion dur="2.1s" begin="0.9s" repeatCount="indefinite" path="M 498 180 C 540 180, 545 248, 588 248"/></circle>
-            <circle r="5" fill="#10B981"><animateMotion dur="2.3s" repeatCount="indefinite" path="M 398 324 L 398 200"/></circle>
+            <circle r="5" fill="#7560DC" filter="url(#glowPrimary)">
+              <animateMotion dur="2.5s" repeatCount="indefinite" path="M 225 74 C 295 74, 330 108, 360 128" />
+            </circle>
+            <circle r="5.5" fill="#7560DC" filter="url(#glowPrimary)">
+              <animateMotion dur="1.7s" repeatCount="indefinite" path="M 225 162 L 298 162" />
+            </circle>
+            <circle r="5" fill="#8B5CF6">
+              <animateMotion dur="2.1s" begin="0.3s" repeatCount="indefinite"
+                path="M 498 144 C 540 144, 545 82, 588 82" />
+            </circle>
+            <circle r="5.5" fill="#0EA5E9">
+              <animateMotion dur="1.9s" begin="0.6s" repeatCount="indefinite" path="M 498 162 L 588 162" />
+            </circle>
+            <circle r="5" fill="#D97706">
+              <animateMotion dur="2.1s" begin="0.9s" repeatCount="indefinite"
+                path="M 498 180 C 540 180, 545 248, 588 248" />
+            </circle>
+            <circle r="5" fill="#10B981">
+              <animateMotion dur="2.3s" repeatCount="indefinite" path="M 398 324 L 398 200" />
+            </circle>
 
-            <rect x="24" y="38" width="200" height="68" rx="13" fill="#F2EFFC" stroke="#7560DC" stroke-width="1.8"/>
-            <text x="42" y="67" font-family="Manrope" font-weight="800" font-size="14" fill="#242538">Auth Boundary</text>
+            <rect x="24" y="38" width="200" height="68" rx="13" fill="#F2EFFC" stroke="#7560DC" stroke-width="1.8" />
+            <text x="42" y="67" font-family="Manrope" font-weight="800" font-size="14" fill="#242538">Auth
+              Boundary</text>
             <text x="42" y="88" font-family="JetBrains Mono" font-size="11.5" fill="#7560DC">Google OAuth · Email</text>
 
-            <rect x="24" y="126" width="200" height="72" rx="13" fill="#FFFFFF" stroke="#7560DC" stroke-width="2.2"/>
-            <text x="42" y="157" font-family="Manrope" font-weight="800" font-size="15" fill="#1E293B">React 19 PWA</text>
-            <text x="42" y="178" font-family="JetBrains Mono" font-size="11.5" fill="#64748B">HTTPS · Bearer Token</text>
+            <rect x="24" y="126" width="200" height="72" rx="13" fill="#FFFFFF" stroke="#7560DC" stroke-width="2.2" />
+            <text x="42" y="157" font-family="Manrope" font-weight="800" font-size="15" fill="#1E293B">React 19
+              PWA</text>
+            <text x="42" y="178" font-family="JetBrains Mono" font-size="11.5" fill="#64748B">HTTPS · Bearer
+              Token</text>
 
-            <rect x="24" y="224" width="208" height="62" rx="13" fill="#F0F9FF" stroke="#0EA5E9" stroke-width="1.8"/>
-            <text x="40" y="252" font-family="Manrope" font-weight="800" font-size="14" fill="#0C4A6E">Security Headers</text>
-            <text x="40" y="271" font-family="JetBrains Mono" font-size="11" fill="#0284C7">CSP · HSTS · 10 MiB Cap</text>
+            <rect x="24" y="224" width="208" height="62" rx="13" fill="#F0F9FF" stroke="#0EA5E9" stroke-width="1.8" />
+            <text x="40" y="252" font-family="Manrope" font-weight="800" font-size="14" fill="#0C4A6E">Security
+              Headers</text>
+            <text x="40" y="271" font-family="JetBrains Mono" font-size="11" fill="#0284C7">CSP · HSTS · 10 MiB
+              Cap</text>
 
-            <rect x="298" y="126" width="200" height="72" rx="13" fill="#FFFFFF" stroke="#7560DC" stroke-width="2.5"/>
-            <text x="316" y="157" font-family="Manrope" font-weight="800" font-size="15" fill="#7560DC">API &amp; AI Gateway</text>
-            <text x="316" y="178" font-family="JetBrains Mono" font-size="11" fill="#475569">Depends(user / admin)</text>
+            <rect x="298" y="126" width="200" height="72" rx="13" fill="#FFFFFF" stroke="#7560DC" stroke-width="2.5" />
+            <text x="316" y="157" font-family="Manrope" font-weight="800" font-size="15" fill="#7560DC">API &amp; AI
+              Gateway</text>
+            <text x="316" y="178" font-family="JetBrains Mono" font-size="11" fill="#475569">Depends(user /
+              admin)</text>
 
-            <rect x="588" y="48" width="224" height="66" rx="13" fill="#F2EFFC" stroke="#7560DC" stroke-width="2"/>
-            <text x="606" y="77" font-family="Manrope" font-weight="800" font-size="14" fill="#242538">Multi-AI Failover</text>
+            <rect x="588" y="48" width="224" height="66" rx="13" fill="#F2EFFC" stroke="#7560DC" stroke-width="2" />
+            <text x="606" y="77" font-family="Manrope" font-weight="800" font-size="14" fill="#242538">Multi-AI
+              Failover</text>
             <text x="606" y="96" font-family="JetBrains Mono" font-size="11" fill="#7560DC">Numes → CF → Groq</text>
 
-            <rect x="588" y="128" width="224" height="66" rx="13" fill="#F0F9FF" stroke="#0EA5E9" stroke-width="2"/>
-            <text x="606" y="157" font-family="Manrope" font-weight="800" font-size="14" fill="#0C4A6E">MentoSearch &amp; Brevo</text>
-            <text x="606" y="176" font-family="JetBrains Mono" font-size="11" fill="#0284C7">6+ Indexes · Mail API</text>
+            <rect x="588" y="128" width="224" height="66" rx="13" fill="#F0F9FF" stroke="#0EA5E9" stroke-width="2" />
+            <text x="606" y="157" font-family="Manrope" font-weight="800" font-size="14" fill="#0C4A6E">MentoSearch
+              &amp; Brevo</text>
+            <text x="606" y="176" font-family="JetBrains Mono" font-size="11" fill="#0284C7">6+ Indexes · Mail
+              API</text>
 
-            <rect x="588" y="214" width="224" height="66" rx="13" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
-            <text x="606" y="243" font-family="Manrope" font-weight="800" font-size="14" fill="#78350F">RapidOCR 3.10.0</text>
-            <text x="606" y="262" font-family="JetBrains Mono" font-size="11" fill="#D97706">Local CPU ONNX Engine</text>
+            <rect x="588" y="214" width="224" height="66" rx="13" fill="#FFFBEB" stroke="#D97706" stroke-width="2" />
+            <text x="606" y="243" font-family="Manrope" font-weight="800" font-size="14" fill="#78350F">RapidOCR
+              3.10.0</text>
+            <text x="606" y="262" font-family="JetBrains Mono" font-size="11" fill="#D97706">Local CPU ONNX
+              Engine</text>
 
-            <rect x="888" y="110" width="208" height="104" rx="15" fill="#FFFFFF" stroke="#10B981" stroke-width="2.5"/>
-            <text x="906" y="144" font-family="Manrope" font-weight="800" font-size="15" fill="#065F46">Cloud Firestore</text>
-            <text x="906" y="166" font-family="Manrope" font-weight="700" font-size="13.5" fill="#1E293B">&amp; Private Vercel Blob</text>
+            <rect x="888" y="110" width="208" height="104" rx="15" fill="#FFFFFF" stroke="#10B981" stroke-width="2.5" />
+            <text x="906" y="144" font-family="Manrope" font-weight="800" font-size="15" fill="#065F46">Cloud
+              Firestore</text>
+            <text x="906" y="166" font-family="Manrope" font-weight="700" font-size="13.5" fill="#1E293B">&amp; Private
+              Vercel Blob</text>
             <text x="906" y="190" font-family="JetBrains Mono" font-size="11" fill="#10B981">SQLite WAL Parity</text>
 
-            <rect x="275" y="324" width="565" height="52" rx="13" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
-            <text x="296" y="355" font-family="JetBrains Mono" font-weight="700" font-size="12.5" fill="#065F46">GET /api/v1/health · Live Readiness &amp; Telemetry (253.30 ms avg)</text>
-            <circle cx="812" cy="350" r="7" fill="#10B981" class="live-pulse"/>
+            <rect x="275" y="324" width="565" height="52" rx="13" fill="#ECFDF5" stroke="#10B981" stroke-width="2" />
+            <text x="296" y="355" font-family="JetBrains Mono" font-weight="700" font-size="12.5" fill="#065F46">GET
+              /api/v1/health · Live Readiness &amp; Telemetry (253.30 ms avg)</text>
+            <circle cx="812" cy="350" r="7" fill="#10B981" class="live-pulse" />
           </svg>
         </div>
       </div>
@@ -1210,19 +1561,27 @@
     <!-- ==================== SLIDE 8: SYSTEM WORKFLOW AND PROCESS FLOW ==================== -->
     <section class="slide" data-eyebrow="08 · SYSTEM WORKFLOW" data-title="Main Workflows, Interactions & Data Flow">
       <div class="slide-inner">
-        <div class="reveal" style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+        <div class="reveal"
+          style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
           <div>
-            <div class="eyebrow"><i class="fa-solid fa-route"></i> CHAPTER 2 · END-TO-END WORKFLOW (FIG. 2.1 &amp; 2.2)</div>
+            <div class="eyebrow"><i class="fa-solid fa-route"></i> CHAPTER 2 · END-TO-END WORKFLOW (FIG. 2.1 &amp; 2.2)
+            </div>
             <h2 class="headline">From Upload &amp; Conditional OCR to Grounded Study</h2>
           </div>
           <div style="display:flex; gap:8px;">
-            <button type="button" class="btn-soft" data-zoom="assets/fig2_2_flowchart.png" data-cap="Figure 2.2 — End-to-End System Process Flowchart"><i class="fa-solid fa-diagram-project"></i> Flowchart (Fig 2.2)</button>
-            <button type="button" class="btn-soft" data-zoom="assets/fig2_1_use_case.png" data-cap="Figure 2.1 — CdMento System Use Case Diagram"><i class="fa-solid fa-users"></i> Use Case (Fig 2.1)</button>
+            <button type="button" class="btn-soft" data-zoom="assets/fig2_2_flowchart.png"
+              data-cap="Figure 2.2 — End-to-End System Process Flowchart"><i class="fa-solid fa-diagram-project"></i>
+              Flowchart (Fig 2.2)</button>
+            <button type="button" class="btn-soft" data-zoom="assets/fig2_1_use_case.png"
+              data-cap="Figure 2.1 — CdMento System Use Case Diagram"><i class="fa-solid fa-users"></i> Use Case (Fig
+              2.1)</button>
           </div>
         </div>
 
         <div class="step-track reveal" style="--d:1" id="journeySteps">
-          <div class="step-progress-line"><div class="step-progress-fill" id="stepFill" style="width:0%;"></div></div>
+          <div class="step-progress-line">
+            <div class="step-progress-fill" id="stepFill" style="width:0%;"></div>
+          </div>
           <button type="button" class="step-btn active" data-step="0" style="--step-color:var(--primary);">
             <div class="step-num">1</div>
             <div style="font-family:var(--font-display); font-weight:700; font-size:14.5px;">Auth &amp; Notebook</div>
@@ -1245,15 +1604,24 @@
           </button>
         </div>
 
-        <div class="card reveal" style="--d:2; display:flex; align-items:center; justify-content:space-between; gap:20px; padding:20px 26px; border-left:5px solid var(--primary);" id="journeyDetailCard">
+        <div class="card reveal"
+          style="--d:2; display:flex; align-items:center; justify-content:space-between; gap:20px; padding:20px 26px; border-left:5px solid var(--primary);"
+          id="journeyDetailCard">
           <div>
-            <div class="mono" id="journeyBadge" style="font-size:11.5px; font-weight:700; color:var(--primary); margin-bottom:4px;">STEP 01 · AUTHENTICATION &amp; NOTEBOOK SCOPING</div>
-            <h3 id="journeyTitle" style="font-family:var(--font-display); font-size:20px; font-weight:800; margin-bottom:6px;">Token Verification &amp; Owner Workspace</h3>
+            <div class="mono" id="journeyBadge"
+              style="font-size:11.5px; font-weight:700; color:var(--primary); margin-bottom:4px;">STEP 01 ·
+              AUTHENTICATION &amp; NOTEBOOK SCOPING</div>
+            <h3 id="journeyTitle"
+              style="font-family:var(--font-display); font-size:20px; font-weight:800; margin-bottom:6px;">Token
+              Verification &amp; Owner Workspace</h3>
             <p id="journeyDesc" style="font-size:14.5px; color:var(--ink-muted); line-height:1.55;">
-              Sign-in via Google OAuth or email/password issues an account-scoped Bearer token. Every request passes through <code>Depends(user)</code> before creating or opening a notebook under <code>users/{uid}/notebooks</code>.
+              Sign-in via Google OAuth or email/password issues an account-scoped Bearer token. Every request passes
+              through <code>Depends(user)</code> before creating or opening a notebook under
+              <code>users/{uid}/notebooks</code>.
             </p>
           </div>
-          <div id="journeyIcon" style="width:60px; height:60px; border-radius:16px; background:var(--primary-soft); color:var(--primary); display:flex; align-items:center; justify-content:center; font-size:24px; flex-shrink:0;">
+          <div id="journeyIcon"
+            style="width:60px; height:60px; border-radius:16px; background:var(--primary-soft); color:var(--primary); display:flex; align-items:center; justify-content:center; font-size:24px; flex-shrink:0;">
             <i class="fa-solid fa-folder-open"></i>
           </div>
         </div>
@@ -1261,110 +1629,154 @@
     </section>
 
     <!-- ==================== SLIDE 9: DATABASE DESIGN ==================== -->
-    <section class="slide" data-eyebrow="09 · DATABASE DESIGN" data-title="NoSQL Document Model, Collections & Relationships">
+    <section class="slide" data-eyebrow="09 · DATABASE DESIGN"
+      data-title="NoSQL Document Model, Collections & Relationships">
       <div class="slide-inner" style="gap:15px;">
-        <div class="reveal" style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+        <div class="reveal"
+          style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
           <div>
             <div class="eyebrow"><i class="fa-solid fa-database"></i> CHAPTER 3 · DATABASE DESIGN (ADBMS)</div>
             <h2 class="headline">Cloud Firestore Hierarchy &amp; SQLite WAL Parity</h2>
           </div>
-          <button type="button" class="btn-soft" data-zoom="assets/fig3_1_data_model.png" data-cap="Figure 3.1 — CdMento NoSQL Document Data Model (Cloud Firestore) & SQLite Parity">
+          <button type="button" class="btn-soft" data-zoom="assets/fig3_1_data_model.png"
+            data-cap="Figure 3.1 — CdMento NoSQL Document Data Model (Cloud Firestore) & SQLite Parity">
             <i class="fa-solid fa-magnifying-glass-plus"></i> Data Model (Fig 3.1)
           </button>
         </div>
 
         <div class="card reveal" style="--d:1; padding:18px 22px;">
-          <svg viewBox="0 0 1120 275" style="width:100%; height:auto; display:block;" aria-label="CdMento NoSQL Data Model">
+          <svg viewBox="0 0 1120 275" style="width:100%; height:auto; display:block;"
+            aria-label="CdMento NoSQL Data Model">
             <defs>
               <linearGradient id="groundedGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#7560DC"/><stop offset="100%" stop-color="#5E48C8"/>
+                <stop offset="0%" stop-color="#7560DC" />
+                <stop offset="100%" stop-color="#5E48C8" />
               </linearGradient>
             </defs>
-            <path d="M 265 138 C 315 138, 325 70, 380 70" fill="none" stroke="#B9AFF0" stroke-width="2.2"/>
-            <path d="M 265 138 C 315 138, 325 205, 380 205" fill="none" stroke="#7DD3FC" stroke-width="2.2"/>
-            <path d="M 500 108 L 500 165" fill="none" stroke="#CBD5E1" stroke-width="2"/>
-            <path d="M 625 70 C 680 70, 690 46, 745 46" fill="none" stroke="#B9AFF0" stroke-width="2.2"/>
-            <path d="M 625 205 C 680 205, 690 138, 745 138" fill="none" stroke="#7560DC" stroke-width="2.5"/>
-            <path d="M 625 205 C 680 205, 690 230, 745 230" fill="none" stroke="#34D399" stroke-width="2.2"/>
+            <path d="M 265 138 C 315 138, 325 70, 380 70" fill="none" stroke="#B9AFF0" stroke-width="2.2" />
+            <path d="M 265 138 C 315 138, 325 205, 380 205" fill="none" stroke="#7DD3FC" stroke-width="2.2" />
+            <path d="M 500 108 L 500 165" fill="none" stroke="#CBD5E1" stroke-width="2" />
+            <path d="M 625 70 C 680 70, 690 46, 745 46" fill="none" stroke="#B9AFF0" stroke-width="2.2" />
+            <path d="M 625 205 C 680 205, 690 138, 745 138" fill="none" stroke="#7560DC" stroke-width="2.5" />
+            <path d="M 625 205 C 680 205, 690 230, 745 230" fill="none" stroke="#34D399" stroke-width="2.2" />
 
-            <circle r="4.5" fill="#7560DC"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 265 138 C 315 138, 325 70, 380 70"/></circle>
-            <circle r="4.5" fill="#0EA5E9"><animateMotion dur="2.6s" begin="0.5s" repeatCount="indefinite" path="M 265 138 C 315 138, 325 205, 380 205"/></circle>
-            <circle r="4.5" fill="#7560DC"><animateMotion dur="2.2s" begin="1s" repeatCount="indefinite" path="M 625 205 C 680 205, 690 138, 745 138"/></circle>
+            <circle r="4.5" fill="#7560DC">
+              <animateMotion dur="2.6s" repeatCount="indefinite" path="M 265 138 C 315 138, 325 70, 380 70" />
+            </circle>
+            <circle r="4.5" fill="#0EA5E9">
+              <animateMotion dur="2.6s" begin="0.5s" repeatCount="indefinite"
+                path="M 265 138 C 315 138, 325 205, 380 205" />
+            </circle>
+            <circle r="4.5" fill="#7560DC">
+              <animateMotion dur="2.2s" begin="1s" repeatCount="indefinite"
+                path="M 625 205 C 680 205, 690 138, 745 138" />
+            </circle>
 
-            <rect x="20" y="98" width="245" height="78" rx="13" fill="#FFFFFF" stroke="#7560DC" stroke-width="2"/>
-            <text x="38" y="130" font-family="JetBrains Mono" font-weight="700" font-size="14.5" fill="#1E293B">users/{uid}</text>
-            <text x="38" y="154" font-family="JetBrains Mono" font-size="11.5" fill="#7560DC">profile · owner isolation</text>
+            <rect x="20" y="98" width="245" height="78" rx="13" fill="#FFFFFF" stroke="#7560DC" stroke-width="2" />
+            <text x="38" y="130" font-family="JetBrains Mono" font-weight="700" font-size="14.5"
+              fill="#1E293B">users/{uid}</text>
+            <text x="38" y="154" font-family="JetBrains Mono" font-size="11.5" fill="#7560DC">profile · owner
+              isolation</text>
 
-            <rect x="380" y="34" width="245" height="74" rx="13" fill="#FFFFFF" stroke="#9A88F2" stroke-width="1.8"/>
-            <text x="398" y="65" font-family="JetBrains Mono" font-weight="700" font-size="14.5" fill="#1E293B">notebooks</text>
-            <text x="398" y="88" font-family="JetBrains Mono" font-size="11.5" fill="#64748B">id · name · revision (CAS)</text>
+            <rect x="380" y="34" width="245" height="74" rx="13" fill="#FFFFFF" stroke="#9A88F2" stroke-width="1.8" />
+            <text x="398" y="65" font-family="JetBrains Mono" font-weight="700" font-size="14.5"
+              fill="#1E293B">notebooks</text>
+            <text x="398" y="88" font-family="JetBrains Mono" font-size="11.5" fill="#64748B">id · name · revision
+              (CAS)</text>
 
-            <rect x="380" y="166" width="245" height="78" rx="13" fill="#F0F9FF" stroke="#0EA5E9" stroke-width="2"/>
-            <text x="398" y="198" font-family="JetBrains Mono" font-weight="700" font-size="14.5" fill="#0C4A6E">sources</text>
-            <text x="398" y="221" font-family="JetBrains Mono" font-size="11.5" fill="#0284C7">notebook_id · chunks · OCR</text>
+            <rect x="380" y="166" width="245" height="78" rx="13" fill="#F0F9FF" stroke="#0EA5E9" stroke-width="2" />
+            <text x="398" y="198" font-family="JetBrains Mono" font-weight="700" font-size="14.5"
+              fill="#0C4A6E">sources</text>
+            <text x="398" y="221" font-family="JetBrains Mono" font-size="11.5" fill="#0284C7">notebook_id · chunks ·
+              OCR</text>
 
-            <rect x="745" y="12" width="350" height="68" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8"/>
-            <text x="765" y="41" font-family="JetBrains Mono" font-weight="700" font-size="14.5" fill="#1E293B">notes · focus_sessions · tasks</text>
-            <text x="765" y="62" font-family="JetBrains Mono" font-size="11.5" fill="#64748B">TipTap JSON · Pomodoro · checklist</text>
+            <rect x="745" y="12" width="350" height="68" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8" />
+            <text x="765" y="41" font-family="JetBrains Mono" font-weight="700" font-size="14.5" fill="#1E293B">notes ·
+              focus_sessions · tasks</text>
+            <text x="765" y="62" font-family="JetBrains Mono" font-size="11.5" fill="#64748B">TipTap JSON · Pomodoro ·
+              checklist</text>
 
-            <rect x="745" y="102" width="350" height="72" rx="13" fill="url(#groundedGrad)"/>
-            <text x="765" y="133" font-family="JetBrains Mono" font-weight="700" font-size="14.5" fill="#FFFFFF">conversations · messages · jobs</text>
-            <text x="765" y="155" font-family="JetBrains Mono" font-size="11.5" fill="#EDE9FE">cited source_ids · async job state</text>
+            <rect x="745" y="102" width="350" height="72" rx="13" fill="url(#groundedGrad)" />
+            <text x="765" y="133" font-family="JetBrains Mono" font-weight="700" font-size="14.5"
+              fill="#FFFFFF">conversations · messages · jobs</text>
+            <text x="765" y="155" font-family="JetBrains Mono" font-size="11.5" fill="#EDE9FE">cited source_ids · async
+              job state</text>
 
-            <rect x="745" y="194" width="350" height="70" rx="13" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
-            <text x="765" y="224" font-family="JetBrains Mono" font-weight="700" font-size="14.5" fill="#065F46">decks · quizzes · attempts · maps</text>
-            <text x="765" y="246" font-family="JetBrains Mono" font-size="11.5" fill="#047857">PyFSRS state · scores · React Flow</text>
+            <rect x="745" y="194" width="350" height="70" rx="13" fill="#ECFDF5" stroke="#10B981" stroke-width="2" />
+            <text x="765" y="224" font-family="JetBrains Mono" font-weight="700" font-size="14.5" fill="#065F46">decks ·
+              quizzes · attempts · maps</text>
+            <text x="765" y="246" font-family="JetBrains Mono" font-size="11.5" fill="#047857">PyFSRS state · scores ·
+              React Flow</text>
           </svg>
         </div>
 
         <div class="grid-3 reveal" style="--d:2">
-          <div class="card" style="padding:14px 18px;"><strong style="color:var(--primary);">SQLite WAL Parity:</strong> <code>records(owner, kind, id, body)</code> mirrors Firestore collections identically in local mode.</div>
-          <div class="card" style="padding:14px 18px;"><strong style="color:var(--sky);">Optimistic Concurrency:</strong> Transactional <code>revision</code> checks prevent stale overwrites (HTTP <code>409 Conflict</code>).</div>
-          <div class="card" style="padding:14px 18px;"><strong style="color:var(--emerald);">Payload Offloading:</strong> Records &gt;150 KB automatically split into <code>record_payloads/{id}/parts</code> or private Blob.</div>
+          <div class="card" style="padding:14px 18px;"><strong style="color:var(--primary);">SQLite WAL Parity:</strong>
+            <code>records(owner, kind, id, body)</code> mirrors Firestore collections identically in local mode.
+          </div>
+          <div class="card" style="padding:14px 18px;"><strong style="color:var(--sky);">Optimistic
+              Concurrency:</strong> Transactional <code>revision</code> checks prevent stale overwrites (HTTP
+            <code>409 Conflict</code>).
+          </div>
+          <div class="card" style="padding:14px 18px;"><strong style="color:var(--emerald);">Payload
+              Offloading:</strong> Records &gt;150 KB automatically split into <code>record_payloads/{id}/parts</code>
+            or private Blob.</div>
         </div>
       </div>
     </section>
 
     <!-- ==================== SLIDE 10: UI/UX DESIGN AND INTERFACE ==================== -->
-    <section class="slide" data-eyebrow="10 · UI/UX DESIGN & INTERFACE" data-title="Wireframes, Navigation & Actual System Screenshots">
+    <section class="slide" data-eyebrow="10 · UI/UX DESIGN & INTERFACE"
+      data-title="Wireframes, Navigation & Actual System Screenshots">
       <div class="slide-inner" style="gap:14px;">
-        <div class="reveal" style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+        <div class="reveal"
+          style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
           <div>
-            <div class="eyebrow"><i class="fa-solid fa-pen-ruler"></i> CHAPTER 3 &amp; 5 · UI/UX DESIGN &amp; LIVE INTERFACE</div>
+            <div class="eyebrow"><i class="fa-solid fa-pen-ruler"></i> CHAPTER 3 &amp; 5 · UI/UX DESIGN &amp; LIVE
+              INTERFACE</div>
             <h2 class="headline">Figma Prototype, Route Guards &amp; Live Module Gallery</h2>
           </div>
           <div class="studio-tabs" id="uiTabs">
-            <button type="button" class="studio-tab active" data-tab="proto" style="--tab-color:var(--primary);">Prototype vs Live</button>
-            <button type="button" class="studio-tab" data-tab="modules" style="--tab-color:var(--violet);">Core Study UI</button>
-            <button type="button" class="studio-tab" data-tab="nav" style="--tab-color:var(--sky);">Navigation &amp; Admin</button>
+            <button type="button" class="studio-tab active" data-tab="proto"
+              style="--tab-color:var(--primary);">Prototype vs Live</button>
+            <button type="button" class="studio-tab" data-tab="modules" style="--tab-color:var(--violet);">Core Study
+              UI</button>
+            <button type="button" class="studio-tab" data-tab="nav" style="--tab-color:var(--sky);">Navigation &amp;
+              Admin</button>
           </div>
         </div>
 
         <div class="reveal" style="--d:1">
           <div class="tab-panel active" id="ui-proto">
             <div class="grid-2">
-              <div class="shot-card" data-zoom="assets/fig3_2_figma_wireframe.png" data-cap="Figure 3.2 — Figma Desktop Wireframe & Interactive Prototype">
+              <div class="shot-card" data-zoom="assets/fig3_2_figma_wireframe.png"
+                data-cap="Figure 3.2 — Figma Desktop Wireframe & Interactive Prototype">
                 <img src="assets/fig3_2_figma_wireframe.png" alt="Figma Wireframe" />
                 <div class="shot-cap"><span>BEFORE · Figma Desktop Wireframe (Fig. 3.2)</span><span>Zoom ↗</span></div>
               </div>
-              <div class="shot-card" data-zoom="assets/ui_01_workspace_home.png" data-cap="Live Production Workspace Home (/workspace · 1440x900)">
+              <div class="shot-card" data-zoom="assets/ui_01_workspace_home.png"
+                data-cap="Live Production Workspace Home (/workspace · 1440x900)">
                 <img src="assets/ui_01_workspace_home.png" alt="Live Workspace" />
-                <div class="shot-cap"><span>AFTER · Live Production Workspace (/workspace)</span><span>Zoom ↗</span></div>
+                <div class="shot-cap"><span>AFTER · Live Production Workspace (/workspace)</span><span>Zoom ↗</span>
+                </div>
               </div>
             </div>
           </div>
 
           <div class="tab-panel" id="ui-modules">
             <div class="grid-3">
-              <div class="shot-card" data-zoom="assets/ui_02_sources_reviewer_studio.png" data-cap="Live /sources — 3-Column Source Studio & Reviewer Controls">
+              <div class="shot-card" data-zoom="assets/ui_02_sources_reviewer_studio.png"
+                data-cap="Live /sources — 3-Column Source Studio & Reviewer Controls">
                 <img src="assets/ui_02_sources_reviewer_studio.png" alt="Sources Studio" />
                 <div class="shot-cap"><span>/sources · Reader &amp; Reviewer Studio</span><span>Zoom</span></div>
               </div>
-              <div class="shot-card" data-zoom="assets/ui_05_ai_chat_citation.png" data-cap="Live /chat — Source-Grounded Answer with Citation Chip">
+              <div class="shot-card" data-zoom="assets/ui_05_ai_chat_citation.png"
+                data-cap="Live /chat — Source-Grounded Answer with Citation Chip">
                 <img src="assets/ui_05_ai_chat_citation.png" alt="AI Chat" />
                 <div class="shot-cap"><span>/chat · Cited Answer &amp; Reference Desk</span><span>Zoom</span></div>
               </div>
-              <div class="shot-card" data-zoom="assets/ui_06_flashcards_fsrs.png" data-cap="Live /flashcards — PyFSRS v6 Review Interface">
+              <div class="shot-card" data-zoom="assets/ui_06_flashcards_fsrs.png"
+                data-cap="Live /flashcards — PyFSRS v6 Review Interface">
                 <img src="assets/ui_06_flashcards_fsrs.png" alt="Flashcards" />
                 <div class="shot-cap"><span>/flashcards · FSRS Spaced Recall</span><span>Zoom</span></div>
               </div>
@@ -1373,15 +1785,18 @@
 
           <div class="tab-panel" id="ui-nav">
             <div class="grid-3">
-              <div class="shot-card" data-zoom="assets/fig3_4_navigation.png" data-cap="Figure 3.4 — Frontend Navigation & Route Guard Architecture">
+              <div class="shot-card" data-zoom="assets/fig3_4_navigation.png"
+                data-cap="Figure 3.4 — Frontend Navigation & Route Guard Architecture">
                 <img src="assets/fig3_4_navigation.png" alt="Navigation Guard" />
                 <div class="shot-cap"><span>Fig. 3.4 · Route Guard Architecture</span><span>Zoom</span></div>
               </div>
-              <div class="shot-card" data-zoom="assets/fig3_3a_mentosearch.png" data-cap="Figure 3.3a — Live MentoSearch Papers Tab & APA Citations">
+              <div class="shot-card" data-zoom="assets/fig3_3a_mentosearch.png"
+                data-cap="Figure 3.3a — Live MentoSearch Papers Tab & APA Citations">
                 <img src="assets/fig3_3a_mentosearch.png" alt="MentoSearch" />
                 <div class="shot-cap"><span>/search · MentoSearch &amp; Citations</span><span>Zoom</span></div>
               </div>
-              <div class="shot-card" data-zoom="assets/ui_09_admin_dashboard.png" data-cap="Live /admin — Redacted Admin Panel KPIs & Logs">
+              <div class="shot-card" data-zoom="assets/ui_09_admin_dashboard.png"
+                data-cap="Live /admin — Redacted Admin Panel KPIs & Logs">
                 <img src="assets/ui_09_admin_dashboard.png" alt="Admin Dashboard" />
                 <div class="shot-cap"><span>/admin · Redacted KPIs &amp; Tickets</span><span>Zoom</span></div>
               </div>
@@ -1392,78 +1807,110 @@
     </section>
 
     <!-- ==================== SLIDE 11: FRONTEND AND PWA IMPLEMENTATION ==================== -->
-    <section class="slide" data-eyebrow="11 · FRONTEND & PWA" data-title="Technologies, Major Modules, Responsive UI & PWA">
+    <section class="slide" data-eyebrow="11 · FRONTEND & PWA"
+      data-title="Technologies, Major Modules, Responsive UI & PWA">
       <div class="slide-inner" style="gap:15px;">
-        <div class="reveal" style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+        <div class="reveal"
+          style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
           <div>
-            <div class="eyebrow"><i class="fa-solid fa-mobile-screen-button"></i> APPLICATION DEVELOPMENT · REACT 19 PWA</div>
+            <div class="eyebrow"><i class="fa-solid fa-mobile-screen-button"></i> APPLICATION DEVELOPMENT · REACT 19 PWA
+            </div>
             <h2 class="headline">Frontend Architecture, Interactive Modules &amp; Service Worker</h2>
           </div>
           <div style="display:flex; gap:8px;">
-            <button type="button" class="btn-soft" data-zoom="assets/ui_00_pwa_manifest_sw.png" data-cap="Live PWA Verification — /manifest.webmanifest & Activated sw.js"><i class="fa-solid fa-bolt"></i> PWA Manifest/SW</button>
-            <button type="button" class="btn-soft" data-zoom="assets/fig3_5c_mobile.png" data-cap="Figure 3.5c — Responsive Mobile Viewport (390px)"><i class="fa-solid fa-mobile"></i> Mobile View</button>
+            <button type="button" class="btn-soft" data-zoom="assets/ui_00_pwa_manifest_sw.png"
+              data-cap="Live PWA Verification — /manifest.webmanifest & Activated sw.js"><i
+                class="fa-solid fa-bolt"></i> PWA Manifest/SW</button>
+            <button type="button" class="btn-soft" data-zoom="assets/fig3_5c_mobile.png"
+              data-cap="Figure 3.5c — Responsive Mobile Viewport (390px)"><i class="fa-solid fa-mobile"></i> Mobile
+              View</button>
           </div>
         </div>
 
         <div class="split-right reveal" style="--d:1">
           <div class="card accent-top" style="--accent:var(--primary);">
-            <span class="mono" style="font-size:11px; font-weight:700; color:var(--primary);">VERIFIED STACK (PACKAGE.JSON)</span>
+            <span class="mono" style="font-size:11px; font-weight:700; color:var(--primary);">VERIFIED STACK
+              (PACKAGE.JSON)</span>
             <div style="display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 14px;">
-              <span class="pill" style="background:var(--primary-soft); color:var(--primary); font-size:11.5px;">React 19.3.1</span>
-              <span class="pill" style="background:var(--primary-soft); color:var(--primary); font-size:11.5px;">TypeScript 7.0</span>
+              <span class="pill" style="background:var(--primary-soft); color:var(--primary); font-size:11.5px;">React
+                19.3.1</span>
+              <span class="pill"
+                style="background:var(--primary-soft); color:var(--primary); font-size:11.5px;">TypeScript 7.0</span>
               <span class="pill" style="background:var(--sky-soft); color:#0369A1; font-size:11.5px;">Vite 8.3.5</span>
-              <span class="pill" style="background:var(--sky-soft); color:#0369A1; font-size:11.5px;">Tailwind CSS 4.3</span>
-              <span class="pill" style="background:var(--violet-soft); color:var(--violet); font-size:11.5px;">Zustand 5</span>
-              <span class="pill" style="background:var(--violet-soft); color:var(--violet); font-size:11.5px;">TipTap 3.32</span>
-              <span class="pill" style="background:var(--emerald-soft); color:#065F46; font-size:11.5px;">React Flow 12</span>
-              <span class="pill" style="background:var(--emerald-soft); color:#065F46; font-size:11.5px;">PDF.js 6.4</span>
+              <span class="pill" style="background:var(--sky-soft); color:#0369A1; font-size:11.5px;">Tailwind CSS
+                4.3</span>
+              <span class="pill" style="background:var(--violet-soft); color:var(--violet); font-size:11.5px;">Zustand
+                5</span>
+              <span class="pill" style="background:var(--violet-soft); color:var(--violet); font-size:11.5px;">TipTap
+                3.32</span>
+              <span class="pill" style="background:var(--emerald-soft); color:#065F46; font-size:11.5px;">React Flow
+                12</span>
+              <span class="pill" style="background:var(--emerald-soft); color:#065F46; font-size:11.5px;">PDF.js
+                6.4</span>
             </div>
             <ul class="clean-list" style="font-size:13px;">
-              <li><span class="tag-badge">PWA</span><span><code>manifest.webmanifest</code> (<code>standalone</code>, maskable icons) + <code>sw.js</code> (<code>cdmento-app-v5</code>) bypassing <code>/api/*</code>.</span></li>
-              <li><span class="tag-badge">LAZY</span><span><code>React.lazy()</code> code-splits Notes, Flashcards, Quiz, MindMap, Focus, MentoSearch &amp; AdminPanel.</span></li>
-              <li><span class="tag-badge">RWD</span><span>Tested across Desktop (1440px), Tablet (768px), and Mobile (390px) Light/Dark modes.</span></li>
+              <li><span class="tag-badge">PWA</span><span><code>manifest.webmanifest</code> (<code>standalone</code>,
+                  maskable icons) + <code>sw.js</code> (<code>cdmento-app-v5</code>) bypassing
+                  <code>/api/*</code>.</span></li>
+              <li><span class="tag-badge">LAZY</span><span><code>React.lazy()</code> code-splits Notes, Flashcards,
+                  Quiz, MindMap, Focus, MentoSearch &amp; AdminPanel.</span></li>
+              <li><span class="tag-badge">RWD</span><span>Tested across Desktop (1440px), Tablet (768px), and Mobile
+                  (390px) Light/Dark modes.</span></li>
             </ul>
           </div>
 
           <div class="card" style="padding:18px 20px;">
             <div class="studio-tabs" id="studioTabs" style="margin-bottom:14px;">
-              <button type="button" class="studio-tab active" data-tab="flashcards" style="--tab-color:var(--primary);"><i class="fa-solid fa-layer-group"></i> 3D FSRS Card</button>
-              <button type="button" class="studio-tab" data-tab="quiz" style="--tab-color:var(--emerald);"><i class="fa-solid fa-circle-check"></i> Quiz Check</button>
-              <button type="button" class="studio-tab" data-tab="cite" style="--tab-color:var(--sky);"><i class="fa-solid fa-quote-left"></i> Citations</button>
+              <button type="button" class="studio-tab active" data-tab="flashcards"
+                style="--tab-color:var(--primary);"><i class="fa-solid fa-layer-group"></i> 3D FSRS Card</button>
+              <button type="button" class="studio-tab" data-tab="quiz" style="--tab-color:var(--emerald);"><i
+                  class="fa-solid fa-circle-check"></i> Quiz Check</button>
+              <button type="button" class="studio-tab" data-tab="cite" style="--tab-color:var(--sky);"><i
+                  class="fa-solid fa-quote-left"></i> Citations</button>
             </div>
 
             <div class="tab-panel active" id="panel-flashcards">
               <div class="flip-scene" id="flipScene">
                 <div class="flip-card" id="flipCard">
                   <div class="flip-face flip-front">
-                    <span class="mono" style="font-size:11px; opacity:0.85; margin-bottom:8px;">PYFSRS v6 FLASHCARD · CLICK TO FLIP</span>
-                    <div style="font-family:var(--font-display); font-size:19px; font-weight:800;">Why does sw.js explicitly bypass /api/* routes?</div>
+                    <span class="mono" style="font-size:11px; opacity:0.85; margin-bottom:8px;">PYFSRS v6 FLASHCARD ·
+                      CLICK TO FLIP</span>
+                    <div style="font-family:var(--font-display); font-size:19px; font-weight:800;">Why does sw.js
+                      explicitly bypass /api/* routes?</div>
                   </div>
                   <div class="flip-face flip-back">
-                    <span class="mono" style="font-size:11px; opacity:0.9; margin-bottom:8px;">ANSWER · RATE AGAIN / HARD / GOOD / EASY</span>
-                    <div style="font-family:var(--font-display); font-size:16.5px; font-weight:700;">So private authenticated user data never enters Service Worker cache storage.</div>
+                    <span class="mono" style="font-size:11px; opacity:0.9; margin-bottom:8px;">ANSWER · RATE AGAIN /
+                      HARD / GOOD / EASY</span>
+                    <div style="font-family:var(--font-display); font-size:16.5px; font-weight:700;">So private
+                      authenticated user data never enters Service Worker cache storage.</div>
                   </div>
                 </div>
               </div>
             </div>
 
             <div class="tab-panel" id="panel-quiz">
-              <div style="font-family:var(--font-display); font-size:15.5px; font-weight:800; margin-bottom:10px;">Which upload strategy avoids Vercel's 4.5 MB body limit?</div>
+              <div style="font-family:var(--font-display); font-size:15.5px; font-weight:800; margin-bottom:10px;">Which
+                upload strategy avoids Vercel's 4.5 MB body limit?</div>
               <div style="display:flex; flex-direction:column; gap:7px;" id="quizOptions">
-                <button type="button" class="quiz-opt" data-correct="true">A. Resumable 3.5 MB chunked upload sessions (up to 10 MiB)</button>
-                <button type="button" class="quiz-opt" data-correct="false">B. Caching unencrypted PDFs in localStorage</button>
+                <button type="button" class="quiz-opt" data-correct="true">A. Resumable 3.5 MB chunked upload sessions
+                  (up to 10 MiB)</button>
+                <button type="button" class="quiz-opt" data-correct="false">B. Caching unencrypted PDFs in
+                  localStorage</button>
               </div>
               <div id="quizFeedback" style="margin-top:8px; font-size:12.5px; font-weight:700;"></div>
             </div>
 
             <div class="tab-panel" id="panel-cite">
               <div style="display:flex; gap:8px; margin-bottom:10px;" id="citationTabs">
-                <button type="button" class="btn-soft active" data-style="apa" style="background:var(--primary); color:#fff;">APA 7th</button>
+                <button type="button" class="btn-soft active" data-style="apa"
+                  style="background:var(--primary); color:#fff;">APA 7th</button>
                 <button type="button" class="btn-soft" data-style="ieee">IEEE</button>
                 <button type="button" class="btn-soft" data-style="mla">MLA 9th</button>
               </div>
-              <div id="citationBox" style="background:var(--bg-sidebar); border:1px solid var(--border); border-radius:10px; padding:12px; font-size:13px; line-height:1.5;">
-                Brooke, J. (1996). SUS: A 'quick and dirty' usability scale. In <em>Usability evaluation in industry</em> (pp. 189–194).
+              <div id="citationBox"
+                style="background:var(--bg-sidebar); border:1px solid var(--border); border-radius:10px; padding:12px; font-size:13px; line-height:1.5;">
+                Brooke, J. (1996). SUS: A 'quick and dirty' usability scale. In <em>Usability evaluation in
+                  industry</em> (pp. 189–194).
               </div>
             </div>
           </div>
@@ -1474,12 +1921,14 @@
     <!-- ==================== SLIDE 12: BACKEND AND API IMPLEMENTATION ==================== -->
     <section class="slide" data-eyebrow="12 · BACKEND & API" data-title="FastAPI, 88 Endpoints, Swagger /docs & CRUD">
       <div class="slide-inner">
-        <div class="reveal" style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+        <div class="reveal"
+          style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
           <div>
             <div class="eyebrow"><i class="fa-solid fa-server"></i> INTEGRATIVE PROGRAMMING &amp; TECH 2 · FASTAPI</div>
             <h2 class="headline">88 REST Endpoints Across 12 OpenAPI Tag Groups</h2>
           </div>
-          <button type="button" class="btn-soft" data-zoom="assets/fig3_7a_swagger.png" data-cap="Figure 3.7a — OpenAPI Swagger UI Overview at /docs">
+          <button type="button" class="btn-soft" data-zoom="assets/fig3_7a_swagger.png"
+            data-cap="Figure 3.7a — OpenAPI Swagger UI Overview at /docs">
             <i class="fa-solid fa-magnifying-glass-plus"></i> OpenAPI /docs Screenshot
           </button>
         </div>
@@ -1508,19 +1957,23 @@
         </div>
 
         <div class="grid-4 reveal" style="--d:2">
-          <div class="shot-card" data-zoom="assets/api_02_tasks_post_201.png" data-cap="Live Production POST /api/v1/tasks → 201 Created">
+          <div class="shot-card" data-zoom="assets/api_02_tasks_post_201.png"
+            data-cap="Live Production POST /api/v1/tasks → 201 Created">
             <img src="assets/api_02_tasks_post_201.png" alt="POST 201" style="max-height:175px;" />
             <div class="shot-cap"><span>POST → 201 Created</span><span>Zoom</span></div>
           </div>
-          <div class="shot-card" data-zoom="assets/api_03_tasks_get_200.png" data-cap="Live Production GET /api/v1/tasks → 200 OK">
+          <div class="shot-card" data-zoom="assets/api_03_tasks_get_200.png"
+            data-cap="Live Production GET /api/v1/tasks → 200 OK">
             <img src="assets/api_03_tasks_get_200.png" alt="GET 200" style="max-height:175px;" />
             <div class="shot-cap"><span>GET → 200 OK</span><span>Zoom</span></div>
           </div>
-          <div class="shot-card" data-zoom="assets/api_04_tasks_patch_200.png" data-cap="Live Production PATCH /api/v1/tasks/{id} → 200 OK (revision 2)">
+          <div class="shot-card" data-zoom="assets/api_04_tasks_patch_200.png"
+            data-cap="Live Production PATCH /api/v1/tasks/{id} → 200 OK (revision 2)">
             <img src="assets/api_04_tasks_patch_200.png" alt="PATCH 200" style="max-height:175px;" />
             <div class="shot-cap"><span>PATCH → 200 OK</span><span>Zoom</span></div>
           </div>
-          <div class="shot-card" data-zoom="assets/api_05_tasks_delete_204.png" data-cap="Live Production DELETE /api/v1/tasks/{id} → 204 No Content">
+          <div class="shot-card" data-zoom="assets/api_05_tasks_delete_204.png"
+            data-cap="Live Production DELETE /api/v1/tasks/{id} → 204 No Content">
             <img src="assets/api_05_tasks_delete_204.png" alt="DELETE 204" style="max-height:175px;" />
             <div class="shot-cap"><span>DELETE → 204 No Content</span><span>Zoom</span></div>
           </div>
@@ -1529,69 +1982,101 @@
     </section>
 
     <!-- ==================== SLIDE 13: DATABASE AND SYSTEM INTEGRATION ==================== -->
-    <section class="slide" data-eyebrow="13 · DB & SYSTEM INTEGRATION" data-title="Communication, Cloud Persistence & External APIs">
+    <section class="slide" data-eyebrow="13 · DB & SYSTEM INTEGRATION"
+      data-title="Communication, Cloud Persistence & External APIs">
       <div class="slide-inner">
         <div class="reveal" style="--d:0">
-          <div class="eyebrow"><i class="fa-solid fa-plug"></i> CHAPTER 3 &amp; 5 · DATABASE &amp; EXTERNAL INTEGRATION</div>
+          <div class="eyebrow"><i class="fa-solid fa-plug"></i> CHAPTER 3 &amp; 5 · DATABASE &amp; EXTERNAL INTEGRATION
+          </div>
           <h2 class="headline">Cloud Firestore Persistence &amp; Server-Brokered APIs</h2>
         </div>
 
         <div class="split-right reveal" style="--d:1">
           <div class="card accent-top" style="--accent:var(--emerald);">
-            <span class="mono" style="font-size:11px; font-weight:700; color:var(--emerald);">PERSISTENCE &amp; INTEGRATIONS (TABLE 3.7)</span>
+            <span class="mono" style="font-size:11px; font-weight:700; color:var(--emerald);">PERSISTENCE &amp;
+              INTEGRATIONS (TABLE 3.7)</span>
             <ul class="clean-list" style="margin-top:10px;">
-              <li><span class="tag-badge">HTTPS</span><span><code>frontend/src/lib/api.ts</code> sends explicit <code>Authorization: Bearer</code> headers, polls <code>waitForJob()</code>, and chunks uploads.</span></li>
-              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">FIRESTORE</span><span>Verified on GCP project <code>cdmento</code> (<code>nam5</code>): notebooks, sources, 121-word notes, decks &amp; chat survive hard reloads.</span></li>
-              <li><span class="tag-badge">AI GW</span><span>Multi-provider failover: <strong>Numes AI</strong> → <strong>Cloudflare Workers AI</strong> → FreeLLMAPI → Groq → OpenRouter.</span></li>
-              <li><span class="tag-badge">EXTERNAL</span><span><strong>Brevo</strong> transactional mail, <strong>6+ Scholarly APIs</strong> (24h cached briefs), and private <strong>Vercel Blob / GCS</strong>.</span></li>
+              <li><span class="tag-badge">HTTPS</span><span><code>frontend/src/lib/api.ts</code> sends explicit
+                  <code>Authorization: Bearer</code> headers, polls <code>waitForJob()</code>, and chunks
+                  uploads.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--emerald-soft); color:#065F46;">FIRESTORE</span><span>Verified on GCP project
+                  <code>cdmento</code> (<code>nam5</code>): notebooks, sources, 121-word notes, decks &amp; chat survive
+                  hard reloads.</span></li>
+              <li><span class="tag-badge">AI GW</span><span>Multi-provider failover: <strong>Numes AI</strong> →
+                  <strong>Cloudflare Workers AI</strong> → FreeLLMAPI → Groq → OpenRouter.</span></li>
+              <li><span class="tag-badge">EXTERNAL</span><span><strong>Brevo</strong> transactional mail, <strong>6+
+                    Scholarly APIs</strong> (24h cached briefs), and private <strong>Vercel Blob / GCS</strong>.</span>
+              </li>
             </ul>
           </div>
 
-          <div class="shot-card" data-zoom="assets/firestore_persistence.png" data-cap="Live Google Cloud Firestore Console — Account-Scoped Notebook Document (Redacted UID)">
+          <div class="shot-card" data-zoom="assets/firestore_persistence.png"
+            data-cap="Live Google Cloud Firestore Console — Account-Scoped Notebook Document (Redacted UID)">
             <img src="assets/firestore_persistence.png" alt="Firestore Persistence" style="max-height:335px;" />
-            <div class="shot-cap"><span>LIVE FIRESTORE (cdmento) · users &gt; email_&lt;REDACTED_UID&gt; &gt; notebooks</span><span>Zoom ↗</span></div>
+            <div class="shot-cap"><span>LIVE FIRESTORE (cdmento) · users &gt; email_&lt;REDACTED_UID&gt; &gt;
+                notebooks</span><span>Zoom ↗</span></div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ==================== SLIDE 14: INFORMATION SECURITY IMPLEMENTATION ==================== -->
-    <section class="slide" data-eyebrow="14 · INFORMATION SECURITY" data-title="Auth, RBAC, Validation & Data Protection">
+    <section class="slide" data-eyebrow="14 · INFORMATION SECURITY"
+      data-title="Auth, RBAC, Validation & Data Protection">
       <div class="slide-inner">
-        <div class="reveal" style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+        <div class="reveal"
+          style="--d:0; display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
           <div>
-            <div class="eyebrow" style="background:var(--amber-soft); color:var(--amber-deep); border-color:#FDE68A;"><i class="fa-solid fa-shield-halved"></i> INFORMATION ASSURANCE &amp; SECURITY (SEC. 3.7)</div>
+            <div class="eyebrow" style="background:var(--amber-soft); color:var(--amber-deep); border-color:#FDE68A;"><i
+                class="fa-solid fa-shield-halved"></i> INFORMATION ASSURANCE &amp; SECURITY (SEC. 3.7)</div>
             <h2 class="headline">Server-Side Access Control, Validation &amp; Hardened Headers</h2>
           </div>
           <div style="display:flex; gap:8px;">
-            <button type="button" class="btn-soft" data-zoom="assets/api_01_tasks_401_unauthorized.png" data-cap="Live 401 Unauthorized — Missing Bearer Token Rejected"><i class="fa-solid fa-lock"></i> 401 Proof</button>
-            <button type="button" class="btn-soft" data-zoom="assets/api_06_admin_403_rbac.png" data-cap="Live 403 Forbidden — Non-Admin Student Blocked on /api/v1/admin/dashboard/kpis"><i class="fa-solid fa-user-shield"></i> 403 RBAC Proof</button>
+            <button type="button" class="btn-soft" data-zoom="assets/api_01_tasks_401_unauthorized.png"
+              data-cap="Live 401 Unauthorized — Missing Bearer Token Rejected"><i class="fa-solid fa-lock"></i> 401
+              Proof</button>
+            <button type="button" class="btn-soft" data-zoom="assets/api_06_admin_403_rbac.png"
+              data-cap="Live 403 Forbidden — Non-Admin Student Blocked on /api/v1/admin/dashboard/kpis"><i
+                class="fa-solid fa-user-shield"></i> 403 RBAC Proof</button>
           </div>
         </div>
 
         <div class="grid-2 reveal" style="--d:1">
           <div class="card accent-top" style="--accent:var(--primary);">
-            <h3 style="font-family:var(--font-display); font-size:17px; font-weight:800; margin-bottom:8px;">Authentication &amp; Token Hygiene</h3>
+            <h3 style="font-family:var(--font-display); font-size:17px; font-weight:800; margin-bottom:8px;">
+              Authentication &amp; Token Hygiene</h3>
             <p style="font-size:13.5px; color:var(--ink-muted); line-height:1.55;">
-              <code>bcrypt</code> with per-password salts (auto-migrating constant-time <code>scrypt</code>), non-enumerating signup/login responses, and <code>SHA-256</code> hashed bearer/action tokens (no ambient session cookies → mitigates CSRF).
+              <code>bcrypt</code> with per-password salts (auto-migrating constant-time <code>scrypt</code>),
+              non-enumerating signup/login responses, and <code>SHA-256</code> hashed bearer/action tokens (no ambient
+              session cookies → mitigates CSRF).
             </p>
           </div>
           <div class="card accent-top" style="--accent:var(--emerald);">
-            <h3 style="font-family:var(--font-display); font-size:17px; font-weight:800; margin-bottom:8px;">Authorization &amp; RBAC</h3>
+            <h3 style="font-family:var(--font-display); font-size:17px; font-weight:800; margin-bottom:8px;">
+              Authorization &amp; RBAC</h3>
             <p style="font-size:13.5px; color:var(--ink-muted); line-height:1.55;">
-              Every owner route uses <code>Depends(user)</code> + parent notebook check; 11 admin routes enforce <code>Depends(check_admin)</code> (verified 403 on non-admin). <code>storage.rules</code> blocks all direct browser file access.
+              Every owner route uses <code>Depends(user)</code> + parent notebook check; 11 admin routes enforce
+              <code>Depends(check_admin)</code> (verified 403 on non-admin). <code>storage.rules</code> blocks all
+              direct browser file access.
             </p>
           </div>
           <div class="card accent-top" style="--accent:var(--amber-deep);">
-            <h3 style="font-family:var(--font-display); font-size:17px; font-weight:800; margin-bottom:8px;">Strict Input &amp; File Validation</h3>
+            <h3 style="font-family:var(--font-display); font-size:17px; font-weight:800; margin-bottom:8px;">Strict
+              Input &amp; File Validation</h3>
             <p style="font-size:13.5px; color:var(--ink-muted); line-height:1.55;">
-              Pydantic v2 <code>ConfigDict(extra="forbid")</code> rejects unexpected fields (422); checks <code>%PDF-</code> headers, &le;1,000 pages, &le;50 MiB DOCX ZIP, null bytes, 10 MiB cap, and <code>html.escape()</code> in emails.
+              Pydantic v2 <code>ConfigDict(extra="forbid")</code> rejects unexpected fields (422); checks
+              <code>%PDF-</code> headers, &le;1,000 pages, &le;50 MiB DOCX ZIP, null bytes, 10 MiB cap, and
+              <code>html.escape()</code> in emails.
             </p>
           </div>
           <div class="card accent-top" style="--accent:var(--violet);">
-            <h3 style="font-family:var(--font-display); font-size:17px; font-weight:800; margin-bottom:8px;">Transport &amp; Secret Protection</h3>
+            <h3 style="font-family:var(--font-display); font-size:17px; font-weight:800; margin-bottom:8px;">Transport
+              &amp; Secret Protection</h3>
             <p style="font-size:13.5px; color:var(--ink-muted); line-height:1.55;">
-              Vercel enforces <code>HSTS preload</code>, strict <code>CSP</code>, <code>X-Frame-Options: DENY</code>, <code>nosniff</code>, <code>COOP</code>, <code>Permissions-Policy</code>, and <code>Cache-Control: no-store</code>. All API keys stay server-side.
+              Vercel enforces <code>HSTS preload</code>, strict <code>CSP</code>, <code>X-Frame-Options: DENY</code>,
+              <code>nosniff</code>, <code>COOP</code>, <code>Permissions-Policy</code>, and
+              <code>Cache-Control: no-store</code>. All API keys stay server-side.
             </p>
           </div>
         </div>
@@ -1599,37 +2084,54 @@
     </section>
 
     <!-- ==================== SLIDE 15: SYSTEM TESTING AND VALIDATION ==================== -->
-    <section class="slide" data-eyebrow="15 · TESTING & VALIDATION" data-title="Functional, API, Database & Security Test Results">
+    <section class="slide" data-eyebrow="15 · TESTING & VALIDATION"
+      data-title="Functional, API, Database & Security Test Results">
       <div class="slide-inner">
         <div class="reveal" style="--d:0">
-          <div class="eyebrow" style="background:var(--emerald-soft); color:#065F46; border-color:#A7F3D0;"><i class="fa-solid fa-check-double"></i> CHAPTER 4 · ACTUAL VERIFICATION RESULTS</div>
+          <div class="eyebrow" style="background:var(--emerald-soft); color:#065F46; border-color:#A7F3D0;"><i
+              class="fa-solid fa-check-double"></i> CHAPTER 4 · ACTUAL VERIFICATION RESULTS</div>
           <h2 class="headline">Automated Suites &amp; Live Production Benchmarks (n = 10)</h2>
         </div>
 
         <div class="grid-4 reveal" style="--d:1">
           <div class="card accent-top" style="--accent:var(--primary); text-align:center; padding:15px;">
-            <div class="metric-num" data-count="135" data-suffix="/135" style="font-family:var(--font-display); font-size:36px; font-weight:800; color:var(--primary);">135/135</div>
+            <div class="metric-num" data-count="135" data-suffix="/135"
+              style="font-family:var(--font-display); font-size:36px; font-weight:800; color:var(--primary);">135/135
+            </div>
             <div style="font-size:12.5px; font-weight:700; margin-top:4px;">Backend pytest Passed</div>
           </div>
           <div class="card accent-top" style="--accent:var(--violet); text-align:center; padding:15px;">
-            <div class="metric-num" data-count="68" data-suffix="/68" style="font-family:var(--font-display); font-size:36px; font-weight:800; color:var(--violet);">68/68</div>
+            <div class="metric-num" data-count="68" data-suffix="/68"
+              style="font-family:var(--font-display); font-size:36px; font-weight:800; color:var(--violet);">68/68</div>
             <div style="font-size:12.5px; font-weight:700; margin-top:4px;">Frontend Vitest + Build</div>
           </div>
           <div class="card accent-top" style="--accent:var(--emerald); text-align:center; padding:15px;">
-            <div class="metric-num" data-count="19" data-suffix="/19" style="font-family:var(--font-display); font-size:36px; font-weight:800; color:var(--emerald);">19/19</div>
+            <div class="metric-num" data-count="19" data-suffix="/19"
+              style="font-family:var(--font-display); font-size:36px; font-weight:800; color:var(--emerald);">19/19
+            </div>
             <div style="font-size:12.5px; font-weight:700; margin-top:4px;">Live RTM Flows Verified</div>
           </div>
           <div class="card accent-top" style="--accent:var(--sky); text-align:center; padding:15px;">
-            <div style="font-family:var(--font-display); font-size:30px; font-weight:800; color:var(--sky); line-height:1.2;">401 · 403 · 422</div>
+            <div
+              style="font-family:var(--font-display); font-size:30px; font-weight:800; color:var(--sky); line-height:1.2;">
+              401 · 403 · 422</div>
             <div style="font-size:12.5px; font-weight:700; margin-top:4px;">Auth, RBAC &amp; Schema Verified</div>
           </div>
         </div>
 
         <div class="card reveal" style="--d:2; padding:16px 20px;">
-          <div class="mono" style="font-size:11px; font-weight:700; color:var(--primary); margin-bottom:8px;">MEASURED LIVE PRODUCTION LATENCY (2026-12-06 · SEQUENTIAL HTTPS · N = 10)</div>
+          <div class="mono" style="font-size:11px; font-weight:700; color:var(--primary); margin-bottom:8px;">MEASURED
+            LIVE PRODUCTION LATENCY (2026-12-06 · SEQUENTIAL HTTPS · N = 10)</div>
           <table class="tbl">
             <thead>
-              <tr><th>Endpoint</th><th class="num">n</th><th class="num">Min (ms)</th><th class="num">Avg (ms)</th><th class="num">Max (ms)</th><th>Observed Status</th></tr>
+              <tr>
+                <th>Endpoint</th>
+                <th class="num">n</th>
+                <th class="num">Min (ms)</th>
+                <th class="num">Avg (ms)</th>
+                <th class="num">Max (ms)</th>
+                <th>Observed Status</th>
+              </tr>
             </thead>
             <tbody>
               <tr><td><code>GET /api/v1/health</code></td><td class="num">10</td><td class="num">248.01</td><td class="num"><strong>253.30</strong></td><td class="num">261.01</td><td>200 (10/10 OK)</td></tr>
@@ -1651,26 +2153,40 @@
     <section class="slide" data-eyebrow="16 · HCI EVALUATION" data-title="Evaluation Method, Status & Honest Findings">
       <div class="slide-inner">
         <div class="reveal" style="--d:0">
-          <div class="eyebrow" style="background:var(--amber-soft); color:var(--amber-deep); border-color:#FDE68A;"><i class="fa-solid fa-clipboard-check"></i> CHAPTER 4.7 &amp; 5.6 · HCI EVALUATION &amp; ASSESSMENT</div>
+          <div class="eyebrow" style="background:var(--amber-soft); color:var(--amber-deep); border-color:#FDE68A;"><i
+              class="fa-solid fa-clipboard-check"></i> CHAPTER 4.7 &amp; 5.6 · HCI EVALUATION &amp; ASSESSMENT</div>
           <h2 class="headline">Usability Instrument Prepared; Formal Scoring Pending</h2>
         </div>
 
         <div class="grid-2 reveal" style="--d:1">
           <div class="card accent-top" style="--accent:var(--primary);">
-            <h3 style="font-family:var(--font-display); font-size:17.5px; font-weight:800; margin-bottom:10px;">Prepared Evaluation Protocol (Appendix F)</h3>
+            <h3 style="font-family:var(--font-display); font-size:17.5px; font-weight:800; margin-bottom:10px;">Prepared
+              Evaluation Protocol (Appendix F)</h3>
             <ul class="clean-list">
-              <li><span class="tag-badge">INSTRUMENT</span><span>Standardized 10-item <strong>System Usability Scale (SUS; Brooke, 1996)</strong> on a 1–5 Likert scale.</span></li>
-              <li><span class="tag-badge">5 TASKS</span><span>(1) Sign in &amp; create notebook, (2) Upload &amp; generate reviewer, (3) Save to Notes &amp; outline, (4) MentoSearch year filter &amp; APA copy, (5) Mobile 5-item quiz.</span></li>
-              <li><span class="tag-badge" style="background:var(--amber-soft); color:#92400E;">STATUS</span><span><strong>[Pending formal participant evaluation]</strong> — zero respondent scores fabricated.</span></li>
+              <li><span class="tag-badge">INSTRUMENT</span><span>Standardized 10-item <strong>System Usability Scale
+                    (SUS; Brooke, 1996)</strong> on a 1–5 Likert scale.</span></li>
+              <li><span class="tag-badge">5 TASKS</span><span>(1) Sign in &amp; create notebook, (2) Upload &amp;
+                  generate reviewer, (3) Save to Notes &amp; outline, (4) MentoSearch year filter &amp; APA copy, (5)
+                  Mobile 5-item quiz.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--amber-soft); color:#92400E;">STATUS</span><span><strong>[Pending formal
+                    participant evaluation]</strong> — zero respondent scores fabricated.</span></li>
             </ul>
           </div>
 
           <div class="card accent-top" style="--accent:var(--emerald);">
-            <h3 style="font-family:var(--font-display); font-size:17.5px; font-weight:800; margin-bottom:10px;">Internal Ergonomic Audit &amp; Live Findings</h3>
+            <h3 style="font-family:var(--font-display); font-size:17.5px; font-weight:800; margin-bottom:10px;">Internal
+              Ergonomic Audit &amp; Live Findings</h3>
             <ul class="clean-list">
-              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">AUDITED</span><span>Internal walkthroughs across Desktop (1440px), Tablet (768px), and Mobile (390px) Light/Dark modes.</span></li>
-              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">REFINED</span><span>Resolved desktop width use, Light/Dark contrast, slide-over drawers, and no-login Guest Playground.</span></li>
-              <li><span class="tag-badge" style="background:var(--rose-soft); color:var(--rose);">NOTED</span><span>WCAG 2.1 AA assistive-tech/Lighthouse audit not yet run; live <code>/notes</code> new empty-note bug documented candidly.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--emerald-soft); color:#065F46;">AUDITED</span><span>Internal walkthroughs
+                  across Desktop (1440px), Tablet (768px), and Mobile (390px) Light/Dark modes.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--emerald-soft); color:#065F46;">REFINED</span><span>Resolved desktop width use,
+                  Light/Dark contrast, slide-over drawers, and no-login Guest Playground.</span></li>
+              <li><span class="tag-badge" style="background:var(--rose-soft); color:var(--rose);">NOTED</span><span>WCAG
+                  2.1 AA assistive-tech/Lighthouse audit not yet run; live <code>/notes</code> new empty-note bug
+                  documented candidly.</span></li>
             </ul>
           </div>
         </div>
@@ -1678,29 +2194,48 @@
     </section>
 
     <!-- ==================== SLIDE 17: RESULTS AND DISCUSSION ==================== -->
-    <section class="slide" data-eyebrow="17 · RESULTS & DISCUSSION" data-title="Achieved Objectives, Challenges & Remaining Limitations">
+    <section class="slide" data-eyebrow="17 · RESULTS & DISCUSSION"
+      data-title="Achieved Objectives, Challenges & Remaining Limitations">
       <div class="slide-inner">
         <div class="reveal" style="--d:0">
-          <div class="eyebrow"><i class="fa-solid fa-chart-line"></i> CHAPTER 5 · RESULTS &amp; DISCUSSION (TABLE 5.1)</div>
+          <div class="eyebrow"><i class="fa-solid fa-chart-line"></i> CHAPTER 5 · RESULTS &amp; DISCUSSION (TABLE 5.1)
+          </div>
           <h2 class="headline">Completed Deliverables, Challenges &amp; Remaining Limits</h2>
         </div>
 
         <div class="split-left reveal" style="--d:1">
           <div class="card accent-top" style="--accent:var(--emerald);">
-            <span class="mono" style="font-size:11px; font-weight:700; color:var(--emerald);">OBJECTIVE &amp; SUBJECT COMPLETION</span>
+            <span class="mono" style="font-size:11px; font-weight:700; color:var(--emerald);">OBJECTIVE &amp; SUBJECT
+              COMPLETION</span>
             <ul class="clean-list" style="margin-top:10px;">
-              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">ACHIEVED</span><span><strong>Obj 1, 3, 4, 5:</strong> Requirements/RTM, 88-route FastAPI + RapidOCR + PyFSRS, Cloud Firestore/external APIs, and security controls.</span></li>
-              <li><span class="tag-badge" style="background:var(--amber-soft); color:#92400E;">PARTIAL</span><span><strong>Obj 2 (HCI):</strong> Responsive React 19 PWA deployed &amp; audited; formal external SUS scoring remains pending.</span></li>
-              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">6 / 6</span><span>All six BSIT subjects (IM, IAS, HCI, IPT2, ADBMS, AppDev) verified inside one live Vercel system.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--emerald-soft); color:#065F46;">ACHIEVED</span><span><strong>Obj 1, 3, 4,
+                    5:</strong> Requirements/RTM, 88-route FastAPI + RapidOCR + PyFSRS, Cloud Firestore/external APIs,
+                  and security controls.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--amber-soft); color:#92400E;">PARTIAL</span><span><strong>Obj 2 (HCI):</strong>
+                  Responsive React 19 PWA deployed &amp; audited; formal external SUS scoring remains pending.</span>
+              </li>
+              <li><span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">6 / 6</span><span>All
+                  six BSIT subjects (IM, IAS, HCI, IPT2, ADBMS, AppDev) verified inside one live Vercel system.</span>
+              </li>
             </ul>
           </div>
 
           <div class="card accent-top" style="--accent:var(--amber-deep);">
-            <span class="mono" style="font-size:11px; font-weight:700; color:var(--amber-deep);">TECHNICAL CHALLENGES &amp; REMAINING LIMITS</span>
+            <span class="mono" style="font-size:11px; font-weight:700; color:var(--amber-deep);">TECHNICAL CHALLENGES
+              &amp; REMAINING LIMITS</span>
             <ul class="clean-list" style="margin-top:10px;">
-              <li><span class="tag-badge" style="background:var(--amber-soft); color:#92400E;">PAYLOAD</span><span>Vercel 4.5 MB limit solved via 3.5 MB chunked multipart uploads + private Blob offloading.</span></li>
-              <li><span class="tag-badge" style="background:var(--amber-soft); color:#92400E;">RATE LIMIT</span><span>Semantic Scholar shared-IP throttling mitigated via graceful multi-provider partial results.</span></li>
-              <li><span class="tag-badge" style="background:var(--rose-soft); color:var(--rose);">QUOTA</span><span>Spark Firestore daily quota (<code>ResourceExhausted</code>) triggered under cold-start log scans; Redis absent in default deploy.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--amber-soft); color:#92400E;">PAYLOAD</span><span>Vercel 4.5 MB limit solved
+                  via 3.5 MB chunked multipart uploads + private Blob offloading.</span></li>
+              <li><span class="tag-badge" style="background:var(--amber-soft); color:#92400E;">RATE
+                  LIMIT</span><span>Semantic Scholar shared-IP throttling mitigated via graceful multi-provider partial
+                  results.</span></li>
+              <li><span class="tag-badge"
+                  style="background:var(--rose-soft); color:var(--rose);">QUOTA</span><span>Spark Firestore daily quota
+                  (<code>ResourceExhausted</code>) triggered under cold-start log scans; Redis absent in default
+                  deploy.</span></li>
             </ul>
           </div>
         </div>
@@ -1708,36 +2243,54 @@
     </section>
 
     <!-- ==================== SLIDE 18: CONCLUSION AND RECOMMENDATIONS ==================== -->
-    <section class="slide aurora-dark" data-dark="true" data-eyebrow="18 · CONCLUSION & RECOMMENDATIONS" data-title="Conclusion, Future Improvements & Live Demo">
-      <div class="floating-orb" style="width:400px;height:400px;background:rgba(117,96,220,0.36);top:-60px;right:-40px;"></div>
-      <div class="floating-orb" style="width:340px;height:340px;background:rgba(16,185,129,0.22);bottom:-60px;left:40px;animation-delay:1.8s;"></div>
+    <section class="slide aurora-dark" data-dark="true" data-eyebrow="18 · CONCLUSION & RECOMMENDATIONS"
+      data-title="Conclusion, Future Improvements & Live Demo">
+      <div class="floating-orb"
+        style="width:400px;height:400px;background:rgba(117,96,220,0.36);top:-60px;right:-40px;"></div>
+      <div class="floating-orb"
+        style="width:340px;height:340px;background:rgba(16,185,129,0.22);bottom:-60px;left:40px;animation-delay:1.8s;">
+      </div>
 
       <div class="slide-inner" style="gap:18px;">
         <div class="reveal" style="--d:0">
-          <div class="eyebrow"><i class="fa-solid fa-flag-checkered"></i> CHAPTER 6 · CONCLUSION &amp; RECOMMENDATIONS</div>
-          <h2 class="hero-title" style="font-size:clamp(30px,3.8vw,48px); margin-top:8px;">Conclusion &amp; <span class="gradient-text">Future Improvements</span></h2>
+          <div class="eyebrow"><i class="fa-solid fa-flag-checkered"></i> CHAPTER 6 · CONCLUSION &amp; RECOMMENDATIONS
+          </div>
+          <h2 class="hero-title" style="font-size:clamp(30px,3.8vw,48px); margin-top:8px;">Conclusion &amp; <span
+              class="gradient-text">Future Improvements</span></h2>
         </div>
 
         <div class="grid-2 reveal" style="--d:1">
-          <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(167,139,250,0.26); border-radius:16px; padding:20px;">
-            <div class="mono" style="font-size:11.5px; color:#34D399; font-weight:700; margin-bottom:8px;">OVERALL CONCLUSION (SEC. 6.1)</div>
+          <div
+            style="background:rgba(255,255,255,0.06); border:1px solid rgba(167,139,250,0.26); border-radius:16px; padding:20px;">
+            <div class="mono" style="font-size:11.5px; color:#34D399; font-weight:700; margin-bottom:8px;">OVERALL
+              CONCLUSION (SEC. 6.1)</div>
             <p style="font-size:14.2px; color:#E2E8F0; line-height:1.6;">
-              BSIT-3B successfully designed, developed, tested, and deployed <strong>CdMento</strong> on Vercel—unifying notebook management, CPU RapidOCR, cited AI tools, PyFSRS flashcards, MentoSearch, and server-side security across all six BSIT subjects (4 objectives fully achieved; formal SUS study pending).
+              BSIT-3B successfully designed, developed, tested, and deployed <strong>CdMento</strong> on Vercel—unifying
+              notebook management, CPU RapidOCR, cited AI tools, PyFSRS flashcards, MentoSearch, and server-side
+              security across all six BSIT subjects (4 objectives fully achieved; formal SUS study pending).
             </p>
           </div>
 
-          <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(167,139,250,0.26); border-radius:16px; padding:20px;">
-            <div class="mono" style="font-size:11.5px; color:#C4B5FD; font-weight:700; margin-bottom:8px;">PROPOSED FUTURE IMPROVEMENTS (SEC. 6.2)</div>
+          <div
+            style="background:rgba(255,255,255,0.06); border:1px solid rgba(167,139,250,0.26); border-radius:16px; padding:20px;">
+            <div class="mono" style="font-size:11.5px; color:#C4B5FD; font-weight:700; margin-bottom:8px;">PROPOSED
+              FUTURE IMPROVEMENTS (SEC. 6.2)</div>
             <ul style="list-style:none; display:flex; flex-direction:column; gap:8px; font-size:13.5px; color:#E2E8F0;">
-              <li><strong>1. Formal Usability &amp; WCAG Audit:</strong> Administer Appendix F SUS to 15–30 BSIT students + Lighthouse/axe checks.</li>
-              <li><strong>2. Redis + Blaze Scaling:</strong> Externalize rate limits/Celery jobs &amp; remove cold-start Firestore scans.</li>
-              <li><strong>3. Post-Defense Security Hygiene:</strong> Rotate demo keys and restrict public <code>/docs</code> if unneeded.</li>
-              <li><strong>4. Collaborative Study:</strong> Shared notebooks, real-time TipTap co-editing, and audio transcription.</li>
+              <li><strong>1. Formal Usability &amp; WCAG Audit:</strong> Administer Appendix F SUS to 15–30 BSIT
+                students + Lighthouse/axe checks.</li>
+              <li><strong>2. Redis + Blaze Scaling:</strong> Externalize rate limits/Celery jobs &amp; remove cold-start
+                Firestore scans.</li>
+              <li><strong>3. Post-Defense Security Hygiene:</strong> Rotate demo keys and restrict public
+                <code>/docs</code> if unneeded.
+              </li>
+              <li><strong>4. Collaborative Study:</strong> Shared notebooks, real-time TipTap co-editing, and audio
+                transcription.</li>
             </ul>
           </div>
         </div>
 
-        <div class="reveal" style="--d:2; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px;">
+        <div class="reveal"
+          style="--d:2; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px;">
           <a class="btn-glow" href="https://cdmento-study-7.vercel.app/" target="_blank" rel="noopener noreferrer">
             <span>Launch Live CdMento System Demo</span><span>↗</span>
           </a>
@@ -1753,24 +2306,33 @@
   <!-- Bottom Floating Controls & Progress Bar -->
   <div class="bottom-chrome">
     <div class="nav-pill">
-      <button type="button" class="ctrl-btn" id="prevBtn" title="Previous (←)"><i class="fa-solid fa-chevron-left"></i></button>
-      <button type="button" class="ctrl-btn" id="nextBtn" title="Next (→)"><i class="fa-solid fa-chevron-right"></i></button>
-      <button type="button" class="ctrl-btn" id="gridBtn" title="18-Slide Overview (G)"><i class="fa-solid fa-grip"></i></button>
-      <button type="button" class="ctrl-btn" id="fsBtn" title="Fullscreen (F)"><i class="fa-solid fa-expand"></i></button>
+      <button type="button" class="ctrl-btn" id="prevBtn" title="Previous (←)"><i
+          class="fa-solid fa-chevron-left"></i></button>
+      <button type="button" class="ctrl-btn" id="nextBtn" title="Next (→)"><i
+          class="fa-solid fa-chevron-right"></i></button>
+      <button type="button" class="ctrl-btn" id="gridBtn" title="18-Slide Overview (G)"><i
+          class="fa-solid fa-grip"></i></button>
+      <button type="button" class="ctrl-btn" id="fsBtn" title="Fullscreen (F)"><i
+          class="fa-solid fa-expand"></i></button>
     </div>
-    <button type="button" class="slide-counter" id="slideCounter" title="Click for 18-Slide Overview (G)">01 / 18</button>
+    <button type="button" class="slide-counter" id="slideCounter" title="Click for 18-Slide Overview (G)">01 /
+      18</button>
   </div>
 
-  <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+  <div class="progress-track">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
 
   <!-- 18-Slide Quick-Jump Grid Modal -->
   <div class="overview-modal" id="overviewModal" aria-hidden="true">
     <div style="max-width:1200px; margin:0 auto; display:flex; align-items:center; justify-content:space-between;">
       <div>
         <div class="eyebrow">QUICK JUMP · 18 REQUIRED SLIDES · BSIT-3B</div>
-        <h2 style="font-family:var(--font-display); font-size:22px; font-weight:800; margin-top:6px;">CdMento Defense Presentation Overview</h2>
+        <h2 style="font-family:var(--font-display); font-size:22px; font-weight:800; margin-top:6px;">CdMento Defense
+          Presentation Overview</h2>
       </div>
-      <button type="button" class="btn-soft" id="closeOverviewBtn"><i class="fa-solid fa-xmark"></i> Close (Esc)</button>
+      <button type="button" class="btn-soft" id="closeOverviewBtn"><i class="fa-solid fa-xmark"></i> Close
+        (Esc)</button>
     </div>
     <div class="overview-grid" id="overviewGrid"></div>
   </div>
@@ -2029,4 +2591,5 @@
     })();
   </script>
 </body>
+
 </html>
