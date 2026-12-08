@@ -1003,6 +1003,7 @@
         <div class="reveal" style="--d:0">
           <div class="eyebrow"><i class="fa-solid fa-sliders"></i> PROJECT SCOPE &amp; LIMITATIONS (TABLE 1.1)</div>
           <h2 class="headline">Implemented Coverage vs. Operational Boundaries</h2>
+          <p class="subcopy" style="margin-top:6px;"><strong>Target Users:</strong> Undergraduate Students &middot; Academic Researchers &middot; Workspace Administrators (plus Guest Preview)</p>
         </div>
 
         <div class="grid-2 reveal" style="--d:1">
@@ -1040,6 +1041,7 @@
           <div>
             <div class="eyebrow"><i class="fa-solid fa-cubes"></i> PROPOSED SYSTEM OVERVIEW</div>
             <h2 class="headline">CdMento: Six BSIT Subjects in One Integrated PWA</h2>
+            <p class="subcopy" style="margin-top:6px;">Account-scoped React 19 PWA + FastAPI study workspace built for students, researchers, and admins to unify source reading, FSRS v6 active recall, and cited research.</p>
           </div>
           <button type="button" class="btn-soft" data-zoom="assets/ui_01_workspace_home.png" data-cap="Live Production Authenticated Home Workspace (/workspace)">
             <i class="fa-solid fa-magnifying-glass-plus"></i> Live Workspace View
@@ -1634,9 +1636,13 @@
               <tr><td><code>POST /api/v1/auth/email/login</code></td><td class="num">10</td><td class="num">1,111.83</td><td class="num"><strong>1,329.22</strong></td><td class="num">1,831.98</td><td>200 (10/10 OK)</td></tr>
               <tr><td><code>GET /api/v1/tasks</code></td><td class="num">10</td><td class="num">369.76</td><td class="num"><strong>502.86</strong></td><td class="num">717.93</td><td>200 (10/10 OK)</td></tr>
               <tr><td><code>POST → PATCH → DELETE /tasks</code> (Cycle)</td><td class="num">10</td><td class="num">1,625.98</td><td class="num"><strong>1,775.50</strong></td><td class="num">1,969.15</td><td>201/200/204 (10/10 OK)</td></tr>
-              <tr><td><code>GET /api/v1/ai/status</code> (Cloudflare AI)</td><td class="num">—</td><td class="num">—</td><td class="num"><strong>3,178</strong></td><td class="num">—</td><td>200 OK (Healthy Failover)</td></tr>
+              <tr><td><code>GET /api/v1/ai/status</code> (Cloudflare AI)</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num"><strong>3,178</strong></td><td class="num">&mdash;</td><td>200 OK (Healthy Failover)</td></tr>
             </tbody>
           </table>
+          <div style="margin-top:10px; padding-top:8px; border-top:1px solid var(--border); font-size:12.5px; color:var(--text-muted); display:flex; align-items:center; gap:8px;">
+            <span class="tag-badge" style="background:var(--emerald-soft); color:#065F46;">DB VERIFIED</span>
+            <span><strong>Database Testing:</strong> Cloud Firestore hard-reload &amp; deep-link persistence + SQLite CAS <code>409 Conflict</code> revision checks passed.</span>
+          </div>
         </div>
       </div>
     </section>
